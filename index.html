@@ -114,12 +114,13 @@ nav a.cta{background:var(--sun);color:var(--onsun);font-weight:700;margin-left:6
 /* skills ribbon */
 .stripwrap{position:relative;z-index:3;overflow:hidden;padding:14px 0;margin-top:-70px}
 .strip{background:var(--ink);color:#fff;rotate:-2deg;margin:0 -3vw;padding:14px 0;overflow:hidden}
+.mqv{overflow:hidden;margin-inline:3vw;-webkit-mask-image:linear-gradient(90deg,transparent 2%,#000 14%,#000 86%,transparent 98%);mask-image:linear-gradient(90deg,transparent 2%,#000 14%,#000 86%,transparent 98%);transform:translateZ(0)}
 .mq2{display:flex;width:max-content;animation:mq 38s linear infinite}
 .mq2 span{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,28px);white-space:nowrap;display:inline-flex;align-items:center;gap:26px;padding-right:26px;letter-spacing:-.01em}
 .mq2 span:nth-child(even){font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
 .mq2 span::after{content:"";width:14px;height:14px;background:var(--sun);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
 @keyframes mq{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.mq2{width:auto;flex-wrap:wrap;padding-inline:4vw}.mq2 .dup{display:none}}
+@media (prefers-reduced-motion:reduce){.mqv{-webkit-mask-image:none;mask-image:none}.mq2{width:auto;flex-wrap:wrap;padding-inline:4vw}.mq2 .dup{display:none}}
 
 /* sky by section: morning to night */
 #jump{background:linear-gradient(180deg,#fff1e2,#e8f2ff)}
@@ -459,7 +460,7 @@ footer a:hover{color:#ffb38a;background:none!important}
   </div>
 </div></header>
 
-<div class="stripwrap"><div class="strip" aria-label="What I do"><div class="mq2" id="mq2"></div></div></div>
+<div class="stripwrap"><div class="strip" aria-label="What I do"><div class="mqv"><div class="mq2" id="mq2"></div></div></div></div>
 
 <section id="jump" class="band" style="padding-bottom:0"><div class="wrap jump">
   <a href="#wins"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></span><strong>Wins</strong><span>Winner, PHANTOM · Top 156 at Reliance T.U.P · Round 3 at Asian Paints</span></a>
@@ -1080,9 +1081,11 @@ function buildRoute(force){
   const hero=document.querySelector('.hero'),rv=$('#reviews');
   const br=boatEl.getBoundingClientRect(),bx=br.left+scrollX+br.width*.5,by=br.top+scrollY+br.height*.42;
   const y0=hero.offsetTop+hero.offsetHeight-(W<700?70:110),y1=by;
-  const m=W<700?.05:.04,L=W*m,R=W*(1-m),step=W<700?560:820,pts=[[W*.07,y0]];
-  let y=y0,side=0;while(y+step<y1-200){y+=step;side^=1;pts.push([side?L:R,y])}
-  const ax=Math.min(W-L,bx+W*(W<700?.32:.22)),ay=y1-(W<700?200:260);if(ay>pts[pts.length-1][1]+120)pts.push([ax,ay]);pts.push([bx,y1]);
+  const m=W<700?.05:.04,L=W*m,R=W*(1-m),step=W<700?560:820;
+  // built from the boat upwards, so the last stretch (the part you see behind "Let's connect") is always the same
+  const ax=Math.min(W-L,bx+W*(W<700?.32:.22)),ay=y1-(W<700?200:260),pts=[[bx,y1],[ax,ay]];
+  let y=ay-(W<700?280:252),side=W<700?1:0;while(y>y0+200){pts.push([side?R:L,y]);y-=step;side^=1}
+  pts.push([W*.07,y0]);pts.reverse();
   let d=`M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
   for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
     const cl=v=>Math.max(L*.6,Math.min(W-L*.6,v)),c1=[cl(p1[0]+(p2[0]-p0[0])/6),p1[1]+(p2[1]-p0[1])/6],c2=[cl(p2[0]-(p3[0]-p1[0])/6),p2[1]-(p3[1]-p1[1])/6];
