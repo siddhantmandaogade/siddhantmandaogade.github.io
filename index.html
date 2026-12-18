@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhant Mandaogade portfolio</title>
+<meta name="claude:search" content="A personal marketing portfolio for an MBA marketing student told as one paper-plane flight. It opens on hills at sunrise, then the sky moves from morning blue through golden hour and sunset to a starry night, while a paper plane follows a dotted route down the page past drifting clouds and lands as a paper boat on a moonlit ocean. Content sits on white paper cards: boarding-pass award tickets, shortcut cards, a brand wall, an award photo, a research dashboard, case studies with real slide decks, LinkedIn writing, experience, reviews and contact. Similar to a scrollytelling personal website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#0f1d33;--mute:#56637a;--line:#e3e8f0;--paper:#fffdf9;--paper2:#f6f3ee;--sun:#ff6a2b;--onsun:#1c0c04;--sky:#2b6fe0;--night:#0b1028;--cream:#fff4e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:#fff1e2;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;position:relative}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(40px,5.6vw,72px);max-width:18ch}
+h2 em,h1 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+h2 i{font-style:normal;color:var(--sun)}
+.band{position:relative;padding-block:clamp(56px,8vw,120px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{position:relative;z-index:2;max-width:1240px;margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin-bottom:14px;opacity:.85}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--sun)}
+.lede{color:var(--mute);max-width:62ch;margin:16px 0 0;font-size:17px}
+.hand{font-family:Caveat,"Comic Sans MS",cursive;font-size:clamp(22px,2.2vw,28px);color:var(--sun);line-height:1}
+img{max-width:100%}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;color:inherit;background:transparent;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.ghost{border-color:rgba(15,29,51,.25)}
+.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--sun);transform-origin:0 50%;transform:scaleX(0);z-index:9}
+
+/* paper look */
+.paper,.jump a,.card,.dash,.post,.box,.quote,.form,.rd,.crow,.empty{background:var(--paper);border:1px solid rgba(15,29,51,.07);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 18px 40px -18px rgba(15,29,51,.28),0 2px 6px rgba(15,29,51,.06)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:8;background:rgba(255,253,249,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(15,29,51,.08);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+nav .logo{flex:none;display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;color:var(--ink);font-weight:600;white-space:nowrap}
+nav .logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:19px}
+nav .links{display:flex;gap:2px;overflow-x:auto;align-items:center}
+nav a,nav button.qv{color:var(--ink);text-decoration:none;padding:9px 12px;border-radius:999px;white-space:nowrap;font-weight:500;font-size:15px;background:transparent;border:0}
+nav a:hover{background:rgba(15,29,51,.06)}
+nav button.qv{border:1.5px solid rgba(15,29,51,.18);margin-left:6px}
+nav button.qv:hover{border-color:var(--ink)}
+nav a.cta{background:var(--sun);color:var(--onsun);font-weight:700;margin-left:6px}
+@media(max-width:860px){nav .links a:not(.cta){display:none}}
+@media(max-width:420px){nav .logo span{display:none}}
+
+/* hero: dawn over the fields */
+.hero{overflow:hidden;padding-bottom:clamp(120px,14vw,200px);background:linear-gradient(180deg,#f6c7a6 0%,#fbd9bd 35%,#fee8d3 70%,#fff1e2 100%)}
+.sun{position:absolute;z-index:0;width:min(46vw,560px);aspect-ratio:1;right:4vw;bottom:2%;border-radius:50%;background:radial-gradient(circle,#ffd27a 0 30%,rgba(255,170,90,.55) 45%,rgba(255,150,90,0) 70%);animation:sunrise 3.5s cubic-bezier(.2,.8,.2,1) both,glow 6s 3.5s ease-in-out infinite alternate}
+@keyframes sunrise{from{transform:translateY(45%);opacity:.3}}
+@keyframes glow{to{transform:scale(1.06)}}
+.hills{position:absolute;z-index:1;left:0;right:0;bottom:-1px;width:100%;height:clamp(120px,18vw,240px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,64px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,253,249,.7);border:1px solid rgba(15,29,51,.1);padding:7px 15px;border-radius:999px;font-size:14px;font-weight:500;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#2fa36b;animation:pulse 1.6s ease-in-out infinite}
+.hero h1{font-size:clamp(60px,9vw,128px);line-height:.92}
+.hero h1 .l2{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.hero h1 .l2 .ch:last-child{color:var(--sun)}
+.hero .tag{font-size:clamp(17px,1.7vw,20px);max-width:44ch;margin:24px 0 28px;color:#4a4a5a}
+.hero .tag b{color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.pic{position:relative;justify-self:center;width:min(100%,390px);margin:30px 0 20px}
+.hp{position:relative;margin:0;background:#fffdf9;padding:14px 14px 0;border-radius:4px;rotate:3deg;box-shadow:0 30px 60px -20px rgba(70,30,10,.45),0 4px 10px rgba(70,30,10,.12);transition:rotate .4s}
+.hp:hover{rotate:0deg}
+.hp::before{content:"";position:absolute;width:110px;height:30px;left:50%;top:-14px;translate:-50% 0;rotate:-4deg;background:rgba(255,215,150,.85)}
+.hp img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.hp figcaption{font-family:Caveat,cursive;font-size:24px;color:#3a2f2a;padding:10px 4px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hp figcaption small{font:600 11px/1 Inter,sans-serif;color:#8a8076;letter-spacing:.5px}
+.tix{position:absolute;z-index:3;left:-18%;bottom:14%;display:grid;gap:12px}
+.tick{position:relative;display:grid;grid-template-columns:auto 1fr;background:#fffdf9;color:var(--ink);border-radius:12px;box-shadow:0 16px 30px -10px rgba(15,29,51,.35);font-size:13px;line-height:1.3;width:230px;rotate:-3deg;animation:bob 5s ease-in-out infinite;overflow:hidden}
+.tick::before{content:"";grid-row:1/3;width:14px;background:var(--sun)}
+.tick .k{grid-column:2;padding:9px 14px 0;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--mute)}
+.tick strong{display:block;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:24px;line-height:1.05;letter-spacing:-.02em}
+.tick .v{grid-column:2;padding:2px 14px 10px;border-top:0}
+.tick.b{margin-left:26px;rotate:2deg;animation-delay:-2.5s}
+.tick.b::before{background:var(--sky)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.stamp{position:absolute;z-index:3;right:-10%;top:-6%;width:clamp(92px,10vw,118px);aspect-ratio:1;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(15,29,51,.5)}
+.stamp svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.stamp .star{width:34%;height:34%;background:var(--sun);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:spin 9s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.now{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:15px;font-weight:500;min-height:28px}
+.now .live{flex:none;display:inline-flex;align-items:center;gap:7px;background:var(--ink);color:#fff;font-size:13px;padding:4px 11px;border-radius:999px}
+.now .live i{width:8px;height:8px;border-radius:50%;background:var(--sun);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25;transform:scale(.7)}}
+#now{transition:opacity .35s,transform .35s}
+#now.out{opacity:0;transform:translateY(8px)}
+.hero h1 .ch{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d) * 45ms + 150ms)}
+@keyframes rise{from{transform:translateY(70%) rotate(8deg);opacity:0}}
+.hero .tag,.hero .btns,.hero .now,.hero .pill{animation:fadeup .9s cubic-bezier(.2,.8,.2,1) both}
+.hero .pill{animation-delay:.05s}.hero .tag{animation-delay:.7s}.hero .btns{animation-delay:.85s}.hero .now{animation-delay:1s}
+.pic{animation:fadeup 1.1s .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.pic{width:min(74%,320px)}.tix{left:-22%}.tick{width:200px}.tick strong{font-size:21px}.stamp{right:-12%}}
+
+/* clouds, route and plane */
+#flight{position:absolute;left:0;top:0;bottom:0;width:100%;z-index:1;pointer-events:none;overflow:hidden;contain:strict}
+#route{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+#route .way{fill:none;stroke:rgba(15,29,51,.22);stroke-width:2;stroke-dasharray:2 10;stroke-linecap:round}
+#plane{position:absolute;left:0;top:0;width:84px;height:84px;margin:-42px 0 0 -42px;will-change:transform;transition:opacity .4s}
+#plane svg{filter:drop-shadow(0 10px 10px rgba(15,29,51,.25))}
+#plane svg{width:100%;height:100%}
+.band:not(.live) *,.wall:not(.live) *{animation-play-state:paused!important}
+.cloud{position:absolute;opacity:.9;animation:drift linear infinite alternate;animation-play-state:paused}.cloud.on{animation-play-state:running}
+.cloud svg{display:block;width:100%;height:auto}
+@keyframes drift{to{transform:translateX(var(--dx,60px))}}
+
+/* skills ribbon */
+.stripwrap{position:relative;z-index:3;overflow:hidden;padding:14px 0;margin-top:-70px}
+.strip{background:var(--ink);color:#fff;rotate:-2deg;margin:0 -3vw;padding:14px 0;overflow:hidden}
+.mq2{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq2 span{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,28px);white-space:nowrap;display:inline-flex;align-items:center;gap:26px;padding-right:26px;letter-spacing:-.01em}
+.mq2 span:nth-child(even){font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+.mq2 span::after{content:"";width:14px;height:14px;background:var(--sun);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq2{width:auto;flex-wrap:wrap;padding-inline:4vw}.mq2 .dup{display:none}}
+
+/* sky by section: morning to night */
+#jump{background:linear-gradient(180deg,#fff1e2,#e8f2ff)}
+.wall{background:linear-gradient(180deg,#e8f2ff,#d9eaff)}
+#wins{background:linear-gradient(180deg,#d9eaff,#c4dfff)}
+#insights{background:linear-gradient(180deg,#c4dfff,#a9cdf8)}
+#work{background:linear-gradient(180deg,#a9cdf8,#cfe0f2 55%,#ffe2bb)}
+#writing{background:linear-gradient(180deg,#ffe2bb,#ffc792)}
+#experience{background:linear-gradient(180deg,#ffc792,#ff9e74)}
+#about{background:linear-gradient(180deg,#ff9e74,#ee7b6a 60%,#b9566a)}
+#reviews{background:linear-gradient(180deg,#b9566a,#5a3f6e 30%,#202a55 70%,#141b3d);color:#fff;--mute:#c9cde0}
+#contact{background:linear-gradient(180deg,#141b3d,#0b1230);color:#fff;--mute:#b9c0d8;overflow:hidden;padding-bottom:clamp(200px,24vw,300px)}
+footer{background:#07112a;color:#9ba6c4;font-size:14px;padding:22px max(5vw,16px)}
+#reviews::before,#contact::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(1.2px 1.2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 120px 80px,#fff,transparent),radial-gradient(1.5px 1.5px at 200px 160px,#fff,transparent),radial-gradient(1px 1px at 300px 40px,#fff,transparent),radial-gradient(1.3px 1.3px at 380px 210px,#fff,transparent),radial-gradient(1px 1px at 60px 230px,#fff,transparent);background-size:420px 260px;opacity:.55}
+#reviews::before{-webkit-mask-image:linear-gradient(180deg,transparent 25%,#000 70%);mask-image:linear-gradient(180deg,transparent 25%,#000 70%)}
+.tw{position:absolute;z-index:0;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 10px 2px rgba(255,255,255,.6);animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.5)}}
+
+/* shortcut cards */
+.jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.jump a{display:flex;flex-direction:column;gap:14px;border-radius:20px;padding:20px;color:var(--ink);text-decoration:none;min-height:190px;transition:transform .25s}
+.jump a:nth-child(odd){rotate:-1deg}.jump a:nth-child(even){rotate:1deg}
+.jump a:hover{rotate:0deg}
+.jump .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#fff}
+.jump a:nth-child(even) .ic{background:var(--sky)}
+.jump .ic svg{width:22px;height:22px}
+.jump strong{font-family:"Inter Tight",sans-serif;font-size:28px;line-height:1;margin-top:auto;letter-spacing:-.02em}
+.jump span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.jump{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){.jump{grid-template-columns:1fr}}
+@media(max-width:600px){.jump a{min-height:0;padding:16px}.jump strong{font-size:24px}.jump span{font-size:13px}}
+
+/* brand wall */
+.wall{padding-block:34px 30px;overflow:hidden}
+.wall p{position:relative;z-index:2;margin:0 0 12px;padding-inline:max(5vw,16px);font-size:14px;color:var(--mute)}
+.wall .vp{position:relative;z-index:2;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.wall .vp:hover .mq{animation-play-state:paused}
+.mq{display:flex;width:max-content;animation:mq 50s linear infinite}
+.mq span{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(30px,3.8vw,48px);white-space:nowrap;padding-right:40px;display:inline-flex;align-items:center;gap:40px;color:var(--ink);letter-spacing:-.02em}
+.mq span:nth-child(even){font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+.mq span:nth-child(3n+2){color:var(--sun)}.mq span:nth-child(3n){color:var(--sky)}
+.mq span::after{content:"";width:8px;height:8px;border-radius:50%;background:rgba(15,29,51,.25);flex:none}
+@media (prefers-reduced-motion:reduce){.wall .vp{-webkit-mask-image:none;mask-image:none}.mq{width:auto;flex-wrap:wrap;padding-inline:max(5vw,16px)}.mq span{font-size:26px}.mq .dup{display:none}}
+.wall small{position:relative;z-index:2;display:block;margin-top:12px;padding-inline:max(5vw,16px);font-size:13px;color:var(--mute)}
+
+/* trophies */
+.troph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.tr{border-radius:22px;padding:24px 22px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;transition:transform .25s;box-shadow:0 18px 40px -18px rgba(15,29,51,.35)}
+.tr strong{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(44px,4.4vw,62px);line-height:.95;letter-spacing:-.03em}
+.tr b{display:block;font-size:17px}
+.tr span{font-size:14.5px;opacity:.85}
+.tr.r{background:var(--sun);color:var(--onsun)}.tr.k{background:var(--sky);color:#fff}.tr.n{background:var(--ink);color:#fff}.tr.p{background:var(--paper);color:var(--ink)}
+.tr.n strong{color:#ffb38a}.tr.p strong{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+@media(max-width:1100px){.troph{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.troph{grid-template-columns:1fr}.tr{min-height:0}}
+
+/* PHANTOM feature */
+.feat-win{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center;margin:0 0 60px}
+.pol{position:relative;justify-self:center;width:min(100%,380px);background:#fffdf9;padding:16px 16px 0;border-radius:4px;box-shadow:0 30px 60px -20px rgba(15,29,51,.45);rotate:-3deg;transition:rotate .35s,transform .35s}
+.pol:hover{rotate:0deg;transform:scale(1.02)}
+.pol::before{content:"";position:absolute;width:120px;height:32px;left:50%;top:-15px;translate:-50% 0;rotate:3deg;background:rgba(255,215,150,.85)}
+.pol img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.pol figcaption{font-family:Caveat,cursive;text-align:center;padding:14px 8px 20px;color:#3a2f2a;display:grid;gap:8px}
+.pol figcaption b{display:block;font-size:clamp(26px,7vw,34px);line-height:1.15}
+.pol figcaption span{display:block;font-size:clamp(17px,4.6vw,22px);line-height:1.3;color:#c0461a}
+.fw .badge{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px}
+.fw .badge i{width:8px;height:8px;border-radius:50%;background:var(--sun);animation:pulse 1.6s ease-in-out infinite}
+.fw h3{font-size:clamp(48px,6vw,80px);margin:14px 0 12px}
+.fw h3 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--sun)}
+.fw>p{color:var(--mute);font-size:17px;max-width:52ch;margin:0}
+.rounds{display:grid;gap:12px;margin:22px 0}
+.rd{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:14px;align-items:baseline;border-radius:16px;padding:14px 18px}
+.rd b{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:24px;color:var(--sun)}
+.rd span{font-size:15.5px}
+.cite{font-family:"Instrument Serif",serif;font-style:italic;font-size:21px;line-height:1.4;border-left:3px solid var(--sun);padding-left:16px;margin:0}
+.cite small{display:block;font-family:Inter,sans-serif;font-style:normal;font-size:13.5px;color:var(--mute);margin-top:6px}
+@media(max-width:820px){.feat-win{grid-template-columns:1fr}.pol{width:min(86%,340px)}}
+@media(max-width:420px){.rd{grid-template-columns:1fr;gap:2px}}
+
+/* insights */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 18px}
+.tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(15,29,51,.2);background:rgba(255,253,249,.6);color:var(--ink);font-weight:500}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dash{border-radius:24px;padding:clamp(20px,3.4vw,40px)}
+.dash h3{font-size:clamp(28px,3.4vw,42px);max-width:24ch}
+.dash .meta{color:var(--mute);font-size:14px;margin:10px 0 24px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.panel h4{margin:0 0 12px;font-size:16px}
+.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 6.2em;align-items:center;gap:10px;margin:9px 0;font-size:15px}
+.bar .t{height:24px;background:#eef2f7;border-radius:999px;overflow:hidden}
+.bar .f{height:100%;background:var(--sky);border-radius:999px;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.bar.hi .f{background:var(--sun)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.big{display:flex;gap:32px;flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.big div strong{display:block;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(40px,4.6vw,60px);line-height:1;color:var(--sun);letter-spacing:-.03em}
+.big div span{font-size:14px;color:var(--mute)}
+.so{margin-top:22px;padding:18px 20px;border-radius:16px;background:#fff4e6;font-size:15.5px}
+.so b{color:#c0461a}
+.src{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}.bar{grid-template-columns:minmax(0,7em) minmax(0,1fr) 5.6em}}
+
+/* projects */
+.head{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(15,29,51,.2);background:rgba(255,253,249,.6);color:var(--ink);font-weight:500}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cards{columns:3 290px;column-gap:18px;margin-top:28px}
+.card{display:flex;flex-direction:column;width:100%;break-inside:avoid;margin:0 0 18px;text-align:left;border-radius:20px;padding:0;overflow:hidden;color:var(--ink);transition:transform .25s}
+.card .cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:#eef2f7}
+.card .cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.card:hover .cover img{transform:scale(1.07)}
+.card .cover .brand{position:absolute;left:12px;top:12px;z-index:1;background:rgba(255,253,249,.92);color:var(--ink);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;max-width:calc(100% - 24px)}
+.card .cover .cnt{position:absolute;right:12px;bottom:12px;z-index:1;background:var(--ink);color:#fff;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.card .top{min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:18px 20px;color:var(--ink);position:relative;overflow:hidden;background:linear-gradient(135deg,#fff4e6,#ffd9b8)!important}
+.card .top .brand{align-self:flex-start;font-size:13px;font-weight:600;background:rgba(255,253,249,.9);padding:5px 12px;border-radius:999px}
+.card .top strong{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:60px;line-height:1}
+.card .body{padding:18px 20px 22px;display:flex;flex-direction:column}
+.card .cat{font-size:13px;color:var(--sky);font-weight:600}
+.card h3{font-size:24px;line-height:1.1;margin-top:6px}
+.card .stat{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.card .stat strong{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:38px;line-height:1;color:var(--sun);letter-spacing:-.03em}
+.card:nth-child(even) .stat strong{color:var(--sky)}
+.card .stat span{font-size:13.5px;color:var(--mute);flex:1 1 10em}
+.card p{margin:10px 0 14px;color:var(--mute);font-size:15px}
+.card .more{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:4px;text-decoration-thickness:2px}
+.card.wide{position:relative;isolation:isolate;border:0;padding:2px;background:transparent}
+.card.wide::before{content:"";position:absolute;z-index:-2;left:50%;top:50%;width:var(--d,1200px);height:var(--d,1200px);margin:calc(var(--d,1200px) / -2) 0 0 calc(var(--d,1200px) / -2);background:conic-gradient(var(--sun),#ffd27a,var(--sky),var(--sun));animation:spin 6s linear infinite;will-change:transform}
+.card.wide::after{content:"";position:absolute;z-index:-1;inset:2px;border-radius:18px;background:var(--paper)}
+.card.wide>*{border-radius:18px 18px 0 0}
+@media (hover:none),(pointer:coarse){body>nav{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(255,253,249,.96)}}
+
+/* case study dialog + deck */
+dialog{width:min(760px,calc(100% - 24px));max-height:calc(100% - 32px);border:0;border-radius:24px;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 40px 90px -20px rgba(15,29,51,.6)}
+dialog#dlg{width:min(1040px,calc(100% - 24px))}
+dialog::backdrop{background:rgba(15,29,51,.55);backdrop-filter:blur(5px)}
+.dtop{padding:28px clamp(18px,4vw,36px);color:var(--ink);position:relative;background:linear-gradient(135deg,#fff4e6,#ffe0c4 60%,#d9eaff)!important}
+.dtop .brand{display:inline-block;font-size:13px;font-weight:600;background:rgba(255,253,249,.85);padding:5px 12px;border-radius:999px}
+.dtop h3{font-size:clamp(30px,4.4vw,46px);margin-top:12px;padding-right:44px}
+.dtop p{margin:8px 0 0;color:var(--mute)}
+.dbody{padding:22px clamp(18px,4vw,36px) 32px}
+.dbody h4{margin:22px 0 6px;font-size:15px;color:#c0461a}
+.dbody h4:first-child{margin-top:0}
+.dbody ul{margin:0;padding-left:20px}
+.dbody li{margin:5px 0}
+.close{position:absolute;z-index:2;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px}
+.note{font-size:13px;color:var(--mute);margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.deck{position:relative;margin:-4px 0 18px}
+.dtabs{display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 12px}
+.dtabs button{font:inherit;font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid rgba(15,29,51,.15);background:#fff;cursor:pointer;color:var(--ink)}
+.dtabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:6px 0 6px}
+.glance div{background:#fff4e8;border:1px solid rgba(192,70,26,.14);border-radius:14px;padding:12px 14px;min-width:0}
+.glance strong{display:block;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:clamp(20px,2.4vw,26px);line-height:1.1;letter-spacing:-.02em;color:var(--ink);overflow-wrap:anywhere}
+.glance span{display:block;margin-top:4px;font-size:13px;line-height:1.35;color:var(--mute)}
+.ls{max-width:74ch}
+.ls h4{font-size:16px!important;margin-top:26px!important}
+.ls p{margin:0 0 10px;line-height:1.68}
+.ls ul{margin:0 0 10px!important}
+.ls li{line-height:1.6;margin:7px 0!important}
+.readmore{display:inline-block;margin:2px 0 0;font-size:13px;color:var(--mute)}
+.dtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;background:#eef2f7;scrollbar-width:none}
+.dtrack::-webkit-scrollbar{display:none}
+.dtrack figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start;scroll-snap-stop:always;display:grid;place-items:center;aspect-ratio:16/9;max-height:68vh}
+.dtrack.tall figure{aspect-ratio:4/5}
+.dtrack img{display:block;width:100%;height:100%;max-height:68vh;object-fit:contain;cursor:zoom-in}
+.dnav{position:absolute;top:calc(50% - 40px);width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:26px;line-height:1;display:grid;place-items:center;box-shadow:0 8px 20px rgba(15,29,51,.3)}
+.dnav:hover{background:var(--sun);color:var(--onsun)}
+.dp{left:10px}.dn{right:10px}
+.dmeta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.dfull{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(15,29,51,.2);background:transparent;color:var(--ink);font-weight:600}
+.dfull:hover{background:var(--ink);color:#fff}
+dialog#lb{width:100vw;height:100vh;max-width:100vw;max-height:100vh;margin:0;border:0;border-radius:0;background:rgba(8,12,28,.96);padding:0}
+.lbwrap{position:absolute;inset:56px 12px 64px;overflow:auto;display:grid;place-items:center}
+.lbwrap img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;border-radius:8px}
+.lbwrap.zoom{place-items:start}
+.lbwrap.zoom img{max-width:none;max-height:none;width:220%;cursor:zoom-out}
+.lbx{position:absolute;z-index:2;top:8px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(15,29,51,.9);color:#fff;font-size:24px}
+.lbn{position:absolute;z-index:2;top:calc(50% - 26px);width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(15,29,51,.9);color:#fff;font-size:30px;line-height:1;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.lbn:hover{background:var(--sun);color:var(--onsun)}
+.lbp{left:12px}.lbq{right:12px}
+.lbc{position:absolute;left:0;right:0;bottom:16px;margin:0;text-align:center;color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.lbh{position:absolute;left:16px;top:18px;margin:0;color:#b9c0d8;font-size:13px;padding-right:70px}
+@media(max-width:700px){.lbwrap{inset:52px 6px 76px}.lbn{top:auto;bottom:12px;width:48px;height:48px}.lbp{left:16px}.lbq{right:16px}.lbc{bottom:26px}}
+
+/* recruiter view */
+.qtop{padding:28px clamp(18px,4vw,36px) 20px;padding-right:64px;background:linear-gradient(135deg,#fff4e6,#d9eaff);position:relative;display:flex;gap:18px;align-items:center}
+.qtop img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid #fff;box-shadow:0 6px 16px rgba(15,29,51,.2);flex:none}
+.qtop h3{font-size:clamp(30px,5vw,44px)}
+.qtop p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 4px}
+.qgrid div{background:#f4f6fa;border-radius:14px;padding:12px 14px}
+.qgrid strong{display:block;font-family:"Inter Tight",sans-serif;font-size:24px;line-height:1.05;color:var(--sun);letter-spacing:-.02em}
+.qgrid div:nth-child(even) strong{color:var(--sky)}
+.qgrid span{font-size:13.5px;color:var(--mute)}
+@media(max-width:420px){.qgrid{grid-template-columns:1fr}.qtop img{width:64px;height:64px}}
+
+/* writing */
+.posts{columns:3 300px;column-gap:18px;margin-top:28px}
+.post{display:flex;flex-direction:column;gap:10px;width:100%;break-inside:avoid;margin:0 0 18px;text-align:left;border-radius:20px;padding:22px;color:var(--ink);font:inherit}
+.post .bn{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:clamp(30px,2.8vw,38px);line-height:1;color:#c0461a;overflow-wrap:anywhere}
+.post.feat{background:var(--ink);color:#fff;border-color:var(--ink)}
+.post.feat .bn{color:#ffb38a}
+.post .ser{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;font-weight:500;color:var(--mute)}
+.post.feat .ser,.post.feat p,.post.feat .met{color:#c9d2e6}
+.post .ser span:last-child{flex:none}
+.post h3{font-family:Inter,sans-serif;font-weight:700;font-size:18.5px;line-height:1.3;letter-spacing:-.01em}
+.post p{margin:0;color:var(--mute);font-size:15px}
+.post .tags{display:flex;gap:6px;flex-wrap:wrap}
+.post .tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:#f1efe9;color:var(--ink)}
+.post.feat .tags span{background:rgba(255,255,255,.12);color:#fff}
+.post .met{padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.post.feat .met{border-color:rgba(255,255,255,.15)}
+.post .met b{color:var(--ink);font-size:15px}.post.feat .met b{color:#fff}
+button.post{cursor:pointer;transition:transform .2s}
+.post .pimg{display:block;width:calc(100% + 44px);max-width:none;margin:-22px -22px 4px;border-radius:20px 20px 0 0;aspect-ratio:16/10;object-fit:cover;object-position:center top;background:#eef2f7}
+.post .pmore{font-weight:600;font-size:14px;color:#c0461a}.post.feat .pmore{color:#ffb38a}
+button.post:hover{transform:translateY(-3px)}
+
+/* experience */
+.tl{margin-top:30px}
+.job{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:26px;padding:26px 0;border-top:1.5px solid rgba(15,29,51,.18)}
+.job .when{font-family:"Instrument Serif",serif;font-style:italic;font-size:28px;color:var(--ink);line-height:1.05}
+.job .when small{display:block;font-family:Inter,sans-serif;font-style:normal;font-weight:500;font-size:14px;color:#5a4a44;margin-top:6px}
+.job h3{font-size:30px}
+.job .role{margin:6px 0 10px;font-weight:600;color:#8a2f10}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:5px 0}
+#experience .lede{color:#4d3d36}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:8px}}
+
+/* about */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.box{border-radius:20px;padding:24px}
+.box h3{font-size:26px;margin-bottom:12px}
+.box p,.box li{font-size:15px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:7px 0}
+.win{display:flex;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.win strong{flex:none;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:28px;color:var(--sun);white-space:nowrap;letter-spacing:-.02em}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{padding:7px 13px;border-radius:999px;background:#f1efe9;font-size:14px;font-weight:500}
+.skills span:nth-child(-n+5){background:var(--ink);color:#fff}
+.edu{width:100%;border-collapse:collapse;font-size:15px}
+.edu td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.edu td:last-child{text-align:right;white-space:nowrap;color:var(--mute);padding-left:10px}
+@media(max-width:900px){.three{grid-template-columns:1fr}}
+
+/* reviews at dusk */
+#reviews h2 i{color:#ffb38a}
+#reviews .eyebrow::before{background:#ffb38a}
+.rv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);margin-top:30px;align-items:start}
+.rvlist{columns:2 260px;column-gap:16px}
+.quote{break-inside:avoid;margin:0 0 16px;border-radius:20px;padding:22px;color:var(--ink)}
+.quote .st{color:var(--sun);font-size:18px;letter-spacing:2px}
+.quote p{font-family:"Instrument Serif",serif;font-style:italic;font-size:21px;line-height:1.35;margin:10px 0 14px}
+.quote b{display:block}.quote span{font-size:14px;color:#56637a}
+.empty{background:rgba(255,253,249,.08);border:1.5px dashed rgba(255,255,255,.35);box-shadow:none;border-radius:22px;padding:clamp(22px,3vw,34px);color:#fff}
+.empty .hand{color:#ffb38a}
+.empty strong{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(28px,3vw,38px);line-height:1.1;margin:8px 0 8px;letter-spacing:-.02em}
+.empty p{margin:0;color:#c9cde0}
+.avg{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.avg strong{font-family:"Inter Tight",sans-serif;font-size:60px;line-height:1;color:#ffb38a}
+.form{border-radius:24px;padding:clamp(20px,3vw,30px);color:var(--ink);--mute:#56637a}
+.form h3{font-size:30px;margin-bottom:6px}
+.form>p,.form .ask>p{margin:0 0 16px;color:var(--mute);font-size:15px}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld label,.fld legend{font-size:14px;font-weight:600}
+.fld input[type=text],.fld textarea{font:inherit;font-size:16px;color:var(--ink);background:#f4f6fa;border:1.5px solid #e1e6ef;border-radius:12px;padding:12px 14px;min-height:46px;width:100%}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--sky)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+fieldset.fld{border:0;padding:0;margin:0 0 14px}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{font-size:34px;line-height:1;color:#d7dce6;cursor:pointer;padding:4px;min-width:44px;min-height:44px;display:grid;place-items:center;transition:transform .15s,color .15s}
+.stars label:hover,.stars label:hover~label,.stars input:checked~label{color:var(--sun)}
+.stars label:hover{transform:scale(1.15)}
+.stars input:focus-visible+label{outline:3px solid var(--sky);border-radius:10px}
+.chk{display:flex;gap:10px;align-items:center;font-size:14.5px;margin:2px 0 16px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--ink)}
+.count{font-size:13px;color:var(--mute);text-align:right}
+.form .btn.solid{width:100%;justify-content:center}
+.err{color:#c0401f;font-size:14px;min-height:20px;margin:8px 0 0}
+.done{display:none}
+.form.sent .ask{display:none}.form.sent .done{display:block}
+.done pre{white-space:pre-wrap;font:15px/1.5 Inter,sans-serif;background:#f4f6fa;border-radius:14px;padding:14px 16px;margin:12px 0}
+.done .btns{margin-top:10px}
+.done .mail{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:860px){.rv{grid-template-columns:1fr}}
+@media(max-width:420px){.two{grid-template-columns:1fr}}
+
+/* contact over the night ocean */
+#contact h2{max-width:14ch;font-size:clamp(46px,7vw,92px)}
+#contact h2 span{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:#ffb38a}
+#contact .eyebrow::before{background:#ffb38a}
+#contact .btn{color:#fff}
+.contact{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end}
+.clist{display:grid;gap:10px}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--ink);border-radius:18px;padding:14px 16px}
+.crow span{font-size:13px;color:#56637a;display:block}
+.crow b{font-size:16px}
+.crow a,.crow button{min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;display:inline-flex;align-items:center}
+.moon{position:absolute;z-index:0;right:12%;top:18%;width:clamp(70px,9vw,120px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffaf0,#f3e7c9 60%,#e0cfa5);box-shadow:0 0 60px 20px rgba(255,240,200,.18)}
+.ocean{position:absolute;z-index:1;left:0;right:0;bottom:0;height:clamp(150px,18vw,230px);overflow:hidden;pointer-events:none}
+.ocean svg{position:absolute;left:0;width:200%;height:100%}
+.ocean .w1{bottom:0;animation:wave 14s linear infinite}
+.ocean .w2{bottom:-14px;animation:wave 9s linear infinite reverse;opacity:.9}
+.ocean .w3{bottom:-30px;animation:wave 6s linear infinite}
+@keyframes wave{to{transform:translateX(-50%)}}
+.glint{position:absolute;left:calc(88% - 60px);bottom:0;width:120px;height:70%;background:linear-gradient(180deg,rgba(255,240,200,0),rgba(255,240,200,.25));-webkit-mask-image:repeating-linear-gradient(180deg,#000 0 3px,transparent 3px 9px);mask-image:repeating-linear-gradient(180deg,#000 0 3px,transparent 3px 9px)}
+.boat{position:absolute;z-index:2;left:12%;bottom:clamp(70px,9vw,110px);width:clamp(70px,8vw,100px);animation:boat 4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes boat{50%{transform:translateY(6px) rotate(-3deg)}}
+.boat path:nth-child(2),.boat path:nth-child(3){transition:fill .5s}.boat.landed{animation:boatland .7s ease-out,boat 4s ease-in-out .7s infinite}@keyframes boatland{0%{transform:none}35%{transform:translateY(9px) scale(1.08)}70%{transform:translateY(-3px)}100%{transform:none}}.boat.landed path:nth-child(2){fill:#ffd2b8}.boat.landed path:nth-child(3){fill:#ff9a6b}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{position:static;background:none;border:0;padding:0;backdrop-filter:none;-webkit-backdrop-filter:none;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:#e6ebf7;text-decoration:none;padding:0!important}
+footer a:hover{color:#ffb38a;background:none!important}
+@media(max-width:760px){.contact{grid-template-columns:1fr}.moon{top:8%}#plane{width:60px;height:60px;margin:-30px 0 0 -30px}}
+</style>
+
+</head>
+<body>
+<div class="prog" id="prog"></div><div id="flight" aria-hidden="true"><svg id="route"><defs><linearGradient id="wg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000"><stop offset="0" stop-color="rgba(15,29,51,.28)"/><stop offset=".8" stop-color="rgba(15,29,51,.28)"/><stop offset=".9" stop-color="rgba(255,255,255,.45)"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8eef8"/></linearGradient></defs><path class="way" stroke="url(#wg)" style="stroke:url(#wg)"/></svg><div id="clouds"></div><div id="plane"><svg viewBox="0 0 64 64"><path d="M4 16 L60 32 L4 48 L18 32 Z" fill="#ffffff" stroke="#0f1d33" stroke-opacity=".35" stroke-width="1" stroke-linejoin="round"/><path d="M18 32 L60 32 L4 48 Z" fill="#dbe3f0"/><path d="M18 32 L60 32 L26 40 Z" fill="#c3cfe3"/></svg></div></div>
+<nav><div class="wrap"><a class="logo" href="#top"><b>SM</b><span>Siddhant Mandaogade</span></a><div class="links"><a href="#wins">Wins</a><a href="#work">Work</a><a href="#insights">Insights</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#reviews">Reviews</a><button class="qv" type="button" id="qvOpen">Recruiter view</button><a class="cta" href="#contact">Contact</a></div></div></nav>
+
+<header class="hero band live" id="top"><div class="sun" aria-hidden="true"></div><svg class="hills" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path fill="#e9c7a0" opacity=".7" d="M0 150C200 96 380 124 560 104C760 84 900 140 1100 112C1260 92 1360 112 1440 102V240H0Z"/><path fill="#c3c99a" d="M0 186C240 132 420 170 640 152C860 134 1000 190 1220 162C1330 148 1400 160 1440 156V240H0Z"/><path fill="#93ad78" d="M0 214C260 178 520 206 760 196C980 186 1180 214 1440 198V240H0Z"/></svg><div class="wrap">
+  <div class="txt">
+    <span class="pill"><i></i>MBA Marketing · SIBM Nagpur · 2026–28</span>
+    <h1 aria-label="Siddhant Mandaogade"><span class="l1" aria-hidden="true">Siddhant</span><br><span class="l2" aria-hidden="true">Mandaogade.</span></h1>
+    <p class="tag">I learned marketing on the ground, then studied why it works. From leading field teams for <b>4+ years</b> to a <b>top 156 of 25,000</b> finish at Reliance T.U.P.</p>
+    <div class="btns"><a class="btn solid" href="#work">Explore my work</a><button class="btn ghost" type="button" id="qvOpen2">Recruiter view</button></div>
+    <div class="now"><span class="live"><i></i>Now</span><span id="now">Just won PHANTOM, SIBM Nagpur’s marketing challenge</span></div>
+  </div>
+  <div class="pic"><i class="spark s1"></i><i class="spark s2"></i><figure class="hp"><img src="photo.jpg" alt="Siddhant Mandaogade in a black suit and tie" width="480" height="600"><figcaption>hi, I’m Siddhant<small>NAGPUR, INDIA</small></figcaption></figure>
+    <div class="stamp" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ring" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text font-size="9.5" font-weight="700" fill="currentColor" font-family="DM Sans,sans-serif"><textPath href="#ring" textLength="236" lengthAdjust="spacing">Brand · Insights · Strategy · Growth ·</textPath></text></svg><i class="star"></i></div>
+    <div class="tix"><div class="tick"><span class="k">Reliance T.U.P 2026</span><span class="v"><strong>Top 156</strong>of 25,000 teams</span></div><div class="tick b"><span class="k">Asian Paints Trailblazers</span><span class="v"><strong>Round 3</strong>after clearing rounds 1 and 2</span></div></div>
+  </div>
+</div></header>
+
+<div class="stripwrap"><div class="strip" aria-label="What I do"><div class="mq2" id="mq2"></div></div></div>
+
+<section id="jump" class="band" style="padding-bottom:0"><div class="wrap jump">
+  <a href="#wins"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></span><strong>Wins</strong><span>Winner, PHANTOM · Top 156 at Reliance T.U.P · Round 3 at Asian Paints</span></a>
+  <a href="#work"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><strong>14 projects</strong><span>Open any card for the full story and the real decks, 120+ slides in all</span></a>
+  <a href="#insights"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><strong>Live research</strong><span>Three studies with real numbers you can click through</span></a>
+  <a href="#writing"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4"/></svg></span><strong>7 posts</strong><span>Brand breakdowns and “Would You Buy It?” concepts</span></a>
+</div></section>
+
+<section class="wall" aria-label="Brands in my work"><p>Brands I've competed for, built cases on and written about</p>
+  <div class="vp"><div class="mq" id="mq"></div></div>
+  <small>Independent student work. These brands don't endorse it.</small>
+</section>
+
+<section id="wins" class="band"><div class="wrap">
+  <div class="feat-win">
+    <figure class="pol"><img src="phantom.jpg" alt="Siddhant holding the PHANTOM certificate of achievement and trophy at SIBM Nagpur" width="900" height="1200" loading="lazy"><figcaption><b>won PHANTOM!</b><span>SIBM Nagpur · 17 Dec 2026</span></figcaption></figure>
+    <div class="fw">
+      <span class="badge"><i></i>Latest win · 17 Dec 2026</span>
+      <h3>We won <em>PHANTOM.</em></h3>
+      <p>A three-round marketing challenge run by SIBM Nagpur’s marketing committee, with a twist: every team had a hidden traitor trying to sabotage it from inside.</p>
+      <div class="rounds">
+        <div class="rd"><b>Case studies</b><span>Pick the best answer when none of the answers is wrong.</span></div>
+        <div class="rd"><b>Barter</b><span>Start with one product and pitch it across campus, trade by trade, for the most expensive item we could get.</span></div>
+        <div class="rd"><b>Treasure hunt</b><span>Decode the clues and bring our brand back from anywhere on campus before the timer ran out.</span></div>
+      </div>
+      <p class="cite">“For embracing every challenge at PHANTOM with curiosity, strategic thinking and a spirit of adventure.”<small>Certificate of Achievement, signed by the Director, SIBM Nagpur</small></p>
+    </div>
+  </div>
+  <span class="eyebrow">Achievements</span>
+  <h2>The short <em>version</em><i>.</i></h2>
+  <div class="troph">
+    <div class="tr r"><strong>Top 1%</strong><div><b>Reliance T.U.P 2026</b><span>Our team made the top 156 of 25,000 teams with Agri Matter.</span></div></div>
+    <div class="tr k"><strong>Round 3</strong><div><b>Asian Paints Trailblazers 2026</b><span>Cleared rounds 1 and 2, then gave the AI interview round.</span></div></div>
+    <div class="tr n"><strong>4+ yrs</strong><div><b>Leading people in the field</b><span>4 years 8 months leading volunteers and field teams on WASH, tribal welfare and skill projects.</span></div></div>
+    <div class="tr p"><strong data-n="14">14</strong><div><b>Projects and cases</b><span>From FMCG and beauty to tyres, biomass, dairy, cricket and quick commerce.</span></div></div>
+  </div>
+</div></section>
+
+<section id="insights" class="band"><div class="wrap">
+  <span class="eyebrow">Insights</span>
+  <h2>What my research <em>found</em><i>.</i></h2>
+  <p class="lede">Real numbers from my own audits and surveys. Pick a study to see the data and what I recommended.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="dash" id="dash" role="tabpanel"></div>
+</div></section>
+
+<section id="work" class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Selected work</span><h2>Projects<i>.</i></h2><p class="lede">Class projects and case competitions, each one a real brief. Tap a card for the full story.</p></div>
+  <div class="chips" id="chips"></div></div>
+  <div class="cards" id="cards"></div>
+</div></section>
+<dialog id="dlg" aria-labelledby="dtitle"><div id="dcontent"></div></dialog>
+<dialog id="lb" aria-label="Slide viewer"><div class="lbwrap" id="lbwrap"><img id="lbimg" alt=""></div><button class="lbx" type="button" id="lbClose" aria-label="Close">×</button><button class="lbn lbp" type="button" id="lbPrev" aria-label="Previous slide">‹</button><button class="lbn lbq" type="button" id="lbNext" aria-label="Next slide">›</button><p class="lbc" id="lbCount"></p><p class="lbh">Tap the slide to zoom · turn your phone sideways for a bigger view</p></dialog>
+
+<section id="writing" class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Writing</span><h2>How I think, <em>in public</em><i>.</i></h2><p class="lede">Brand breakdowns and independent concepts on LinkedIn, including my “Would You Buy It?” series. Numbers are as shown on LinkedIn in December 2026, where I have them.</p></div>
+  <a class="btn" href="https://www.linkedin.com/in/siddhant-mandaogade-a090571b3/recent-activity/all/">Read them on LinkedIn</a></div>
+  <div class="posts" id="posts"></div>
+</div></section>
+
+<section id="experience" class="band"><div class="wrap">
+  <span class="eyebrow">Experience</span>
+  <h2>Where I've <em>worked</em><i>.</i></h2>
+  <p class="lede">From villages to startups: the field taught me people, internships taught me marketing.</p>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="about" class="band"><div class="wrap">
+  <span class="eyebrow">About me</span>
+  <h2>Wins, learning and <em>what I bring</em><i>.</i></h2>
+  <div class="three">
+    <div class="box"><h3>Competitions</h3>
+      <div class="win"><strong>Winner</strong><span>PHANTOM 2026, SIBM Nagpur’s three-round marketing challenge</span></div>
+      <div class="win"><strong>Top 156</strong><span>out of 25,000 teams, Reliance T.U.P 2026</span></div>
+      <div class="win"><strong>Round 3</strong><span>Asian Paints Trailblazers 2026, after clearing rounds 1 and 2</span></div>
+      <p style="color:var(--mute);margin-top:14px">Also entered the TVS Eurogrip × Unstop case with my team (waiting on round 2 results), and built solo case strategies for L’Oréal and Unstop. All three are in Selected work.</p>
+      <h3 style="margin-top:22px">Certification</h3>
+      <p><b>Consumer Neuroscience &amp; Neuromarketing</b><br>Copenhagen Business School, Coursera · Sep–Oct 2026</p>
+      <p style="color:var(--mute)">How attention, emotion and memory shape what people buy, and how tools like eye tracking, EEG and fMRI are used in advertising and packaging.</p>
+    </div>
+    <div class="box"><h3>Beyond the classroom</h3>
+      <ul>
+        <li><b>Content creation:</b> wrote video scripts and shot Reels for an independent Instagram creator.</li>
+        <li><b>Flawsomeberry Ceramics:</b> helped sell an independent ceramics brand at flea markets, pitching directly to shoppers.</li>
+        <li><b>Senior care:</b> led a support staff team at a senior care facility, keeping resident care consistent.</li>
+      </ul>
+      <h3 style="margin-top:22px">Languages</h3>
+      <p>English, Hindi and Marathi, all fluent.</p>
+    </div>
+    <div class="box"><h3>Skills</h3>
+      <div class="skills" id="skills"></div>
+      <h3 style="margin-top:22px">Education</h3>
+      <table class="edu"><tbody id="edu"></tbody></table>
+    </div>
+  </div>
+</div></section>
+
+<section id="reviews" class="band"><i class="tw" style="left:8%;top:40%;animation-delay:-0s"></i><i class="tw" style="left:22%;top:62%;animation-delay:-1.1s"></i><i class="tw" style="left:37%;top:48%;animation-delay:-2.2s"></i><i class="tw" style="left:55%;top:70%;animation-delay:-0.6s"></i><i class="tw" style="left:71%;top:52%;animation-delay:-1.7s"></i><i class="tw" style="left:86%;top:66%;animation-delay:-2.6s"></i><i class="tw" style="left:93%;top:45%;animation-delay:-0.9s"></i><div class="wrap">
+  <span class="eyebrow">Reviews</span>
+  <h2>Kind <em>words</em><i>.</i></h2>
+  <p class="lede">Worked with me, studied with me or read my work? I’d love to hear what you think. Reviews go up here with your name and role, only if you say so.</p>
+  <div class="rv">
+    <div id="rvShow"></div>
+    <form class="form" id="rvForm" novalidate>
+      <div class="ask">
+        <h3>Leave a review</h3>
+        <p>Takes under a minute. Name and role are optional.</p>
+        <fieldset class="fld"><legend>Your rating</legend>
+          <div class="stars">
+            <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars">★</label>
+            <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label>
+            <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label>
+            <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label>
+            <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label>
+          </div>
+        </fieldset>
+        <div class="two">
+          <div class="fld"><label for="rvName">Your name</label><input type="text" id="rvName" maxlength="60" autocomplete="name"></div>
+          <div class="fld"><label for="rvRole">Your role and company</label><input type="text" id="rvRole" maxlength="80" placeholder="e.g. Classmate, SIBM"></div>
+        </div>
+        <div class="fld"><label for="rvText">In a line or two</label><textarea id="rvText" maxlength="280"></textarea><span class="count" id="rvCount">0 / 280</span></div>
+        <label class="chk"><input type="checkbox" id="rvPublic" checked> Show my name and role with the review</label>
+        <button class="btn solid" type="submit">Send review</button>
+        <p class="err" id="rvErr" role="alert"></p>
+      </div>
+      <div class="done" aria-live="polite">
+        <h3>One last step</h3>
+        <p style="margin:0;color:var(--mute)">This page can’t save reviews on its own, so please send this to me on LinkedIn or by email. I’ll add it here.</p>
+        <pre id="rvMsg"></pre>
+        <div class="btns"><button class="btn solid" type="button" id="rvCopy">Copy review</button><a class="btn" href="https://www.linkedin.com/in/siddhant-mandaogade-a090571b3">Open my LinkedIn</a></div>
+        <p class="mail">Or email<br><b style="font-size:13.5px;color:var(--ink)">siddhant.mandaogade2028@sibmnagpur.edu.in</b></p>
+        <button class="btn" type="button" id="rvAgain" style="margin-top:6px;min-height:44px">Write another</button>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<section id="contact" class="band"><div class="moon" aria-hidden="true"></div><i class="tw" style="left:30%;top:12%"></i><i class="tw" style="left:48%;top:22%;animation-delay:-1.4s"></i><i class="tw" style="left:66%;top:9%;animation-delay:-2.2s"></i><i class="tw" style="left:6%;top:30%;animation-delay:-.7s"></i>
+<div class="ocean" aria-hidden="true"><div class="glint"></div><svg class="w1" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#13265a" d="M0 40Q90 14 180 40T360 40T540 40T720 40T900 40T1080 40T1260 40T1440 40V120H0Z"/></svg><svg class="w2" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#0d1c46" d="M0 56Q90 32 180 56T360 56T540 56T720 56T900 56T1080 56T1260 56T1440 56V120H0Z"/></svg><svg class="w3" viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#081433" d="M0 72Q90 52 180 72T360 72T540 72T720 72T900 72T1080 72T1260 72T1440 72V120H0Z"/></svg></div>
+<svg class="boat" viewBox="0 0 120 70" aria-hidden="true"><path d="M8 40H112L92 62H28Z" fill="#efe9de"/><path d="M60 4V40H28Z" fill="#ffffff"/><path d="M60 4V40H92Z" fill="#d9d1c2"/><path d="M8 40L60 50L112 40Z" fill="#e2dccf"/></svg>
+<div class="wrap contact">
+  <div><span class="eyebrow">Contact</span><h2>Let’s <span>connect.</span></h2><p style="max-width:44ch;font-size:18px;margin:18px 0 0;color:var(--mute)">For a project, a collaboration or a good conversation about brands, this is where to find me.</p></div>
+  <div class="clist">
+    <div class="crow"><div><span>Email</span><b id="em">siddhant.mandaogade2028@<wbr>sibmnagpur.edu.in</b></div><button id="copy" type="button">Copy</button></div>
+    <div class="crow"><div><span>Phone</span><b>+91 83080 52263</b></div><a href="tel:+918308052263">Call</a></div>
+    <div class="crow"><div><span>LinkedIn</span><b>siddhant-mandaogade</b></div><a href="https://www.linkedin.com/in/siddhant-mandaogade-a090571b3">Open</a></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>Siddhant S. Mandaogade · MBA Marketing, SIBM Nagpur</span><nav aria-label="Footer"><a href="#work">Projects</a><a href="#wins">Wins</a><a href="#experience">Experience</a><a href="#reviews">Reviews</a><a href="https://www.linkedin.com/in/siddhant-mandaogade-a090571b3">LinkedIn</a><a href="#top">Back to top</a></nav></div></footer>
+
+<dialog id="quick" aria-labelledby="qtitle">
+  <div class="qtop"><img src="photo.jpg" alt=""><div><h3 id="qtitle">Siddhant Mandaogade.</h3><p>MBA Marketing, SIBM Nagpur · 2026–28 · Nagpur, India</p></div><button class="close" type="button" aria-label="Close">×</button></div>
+  <div class="dbody">
+    <h4>Highlights</h4>
+    <div class="qgrid">
+      <div><strong>Winner</strong><span>PHANTOM 2026, SIBM Nagpur marketing challenge</span></div>
+      <div><strong>Top 156</strong><span>of 25,000 teams, Reliance T.U.P 2026</span></div>
+      <div><strong>Round 3</strong><span>Asian Paints Trailblazers 2026</span></div>
+      <div><strong>4+ yrs</strong><span>leading volunteers and field teams</span></div>
+    </div>
+    <h4>Right now</h4>
+    <ul><li>Sales and Marketing Intern at Skilled Sapiens (live project)</li></ul>
+    <h4>Strongest at</h4>
+    <ul><li>Consumer research and surveys that end in a clear recommendation</li><li>Brand positioning, go-to-market and campaign ideas</li><li>Talking to customers face to face, in English, Hindi and Marathi</li></ul>
+    <div class="btns" style="margin-top:22px"><a class="btn solid" href="#work" data-close>See projects</a><button class="btn ghost" type="button" id="qvCopy">Copy email</button><a class="btn ghost" href="https://www.linkedin.com/in/siddhant-mandaogade-a090571b3">LinkedIn</a></div>
+  </div>
+</dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+/* ---------- always open at the top ---------- */
+try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+let touched=false;
+['wheel','touchstart','keydown','pointerdown'].forEach(ev=>addEventListener(ev,()=>{touched=true},{passive:true,once:true}));
+const toTop=()=>{if(touched)return;window.scrollTo({top:0,left:0,behavior:'instant'})};
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+toTop();[60,300,900,1800].forEach(t=>setTimeout(toTop,t));addEventListener('load',toTop);addEventListener('pageshow',toTop);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const el=document.querySelector(a.getAttribute('href'));if(!el)return;e.preventDefault();touched=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+
+/* ---------- brand wall ---------- */
+const brandWall=['Reliance','Asian Paints','TVS Eurogrip','L’Oréal','Unstop','Flipkart','Colgate','D-Mart','Swiggy Instamart','Zepto','BMW','Coca-Cola','Apple','Comet','Mumbai Pav Co.','Blue Heaven','SUGAR','Lakmé','V Super Drinks','Rajasthan Royals','Dinshaw’s'];
+const run=brandWall.map(b=>`<span>${b}</span>`).join('');
+$('#mq').innerHTML=run+run.replace(/<span>/g,'<span class="dup" aria-hidden="true">');
+
+/* ---------- insights dashboard ---------- */
+const studies=[
+ {id:'bh',name:'Blue Heaven Instagram',title:'Reels earned about 4x the engagement of static posts, yet were only 18% of the feed.',
+  meta:'Instagram audit of Blue Heaven Cosmetics vs SUGAR and Lakmé · last 100 posts · Social Media Marketing project',
+  left:{h:'Engagement rate by format',max:1.2,unit:'%',rows:[['Static posts',0.17,'0.14–0.20%'],['Reels',1.05,'1.0–1.1%',1]]},
+  right:{h:'What the last 100 posts were',max:30,unit:'%',rows:[['Static posts',24],['Carousels',20],['Reels',18,null,1],['Influencer',13],['UGC',7],['Festive',5]]},
+  figs:[['297K','Instagram followers'],['10x','smaller than SUGAR (3M)'],['50+ yrs','brand legacy, est. 1974']],
+  so:'<b>So what:</b> shift the content mix towards Reels and creators. I pitched “50 Cities, 50 Faces”, one local face from a new city each week for a year, with campus pop-ups and local community meet-ups.'},
+ {id:'ap',name:'Apparel shopping survey',title:'Online wins the click, but quality closes the sale.',
+  meta:'Consumer channel survey, n = 46, mostly students aged 18–25 · Channel Management project',
+  left:{h:'Top reasons for choosing a channel',max:80,unit:'%',rows:[['More variety',67.4,null,1],['Convenience',60.9],['Better prices',58.7]]},
+  right:{h:'Biggest factor at the final decision',max:40,unit:'%',rows:[['Quality',32.6,null,1],['Price',28.3],['Trends',19.6],['Brand',13],['Convenience',6.5]]},
+  figs:[['43.5%','prefer to buy online'],['67.4%','moved from offline to online'],['82.6%','swayed by discounts, at least sometimes']],
+  so:'<b>So what:</b> discounts pull people in, but quality makes them buy. Brands should lead with assortment and quality proof, and use offers to start the visit, not to close it.'},
+ {id:'nx',name:'Preventive health survey',title:'Half the people we surveyed rarely get a routine check-up.',
+  meta:'Primary survey, n = 80, plus WHO reports · NEXUS Nano Guardian, Essentials of Marketing Management (team of 5)',
+  left:{h:'What respondents told us',max:100,unit:'%',rows:[['Rarely or never get check-ups',50,'~50%',1],['Skipped a visit while unwell',75,null,1]]},
+  right:{h:'Barriers they named',max:3,unit:'',rows:[['Cost',3,'named'],['Lack of time',3,'named'],['Low health awareness',3,'named']]},
+  figs:[['₹49,999','individual annual plan'],['₹1,29,999','family plan, up to 4'],['7P','full marketing mix built']],
+  so:'<b>So what:</b> people worry most about cancer, heart disease and mental health, but cost and time stop them. We positioned a premium, continuous-monitoring product sold through doctors, hospitals and corporate wellness programmes.'}
+];
+const bars=(b)=>`<div class="panel"><h4>${b.h}</h4>${b.rows.map(r=>`<div class="bar${r[3]?' hi':''}"><span>${r[0]}</span><div class="t"><div class="f" style="width:0" data-w="${Math.min(100,r[1]/b.max*100)}"></div></div><b>${r[2]||r[1]+b.unit}</b></div>`).join('')}</div>`;
+function showStudy(i){
+  const s=studies[i];
+  document.querySelectorAll('#tabs button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+  $('#dash').innerHTML=`<h3>${s.title}</h3><p class="meta">${s.meta}</p><div class="grid2">${bars(s.left)}${bars(s.right)}</div><div class="big">${s.figs.map(f=>`<div><strong>${f[0]}</strong><span>${f[1]}</span></div>`).join('')}</div><div class="so">${s.so}</div><p class="src">Figures from the project's own research. The barriers chart shows which barriers were named, not how often.</p>`;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('#dash .f').forEach(f=>f.style.width=f.dataset.w+'%')));
+  try{localStorage.setItem('sm-study',i)}catch(e){}
+}
+$('#tabs').innerHTML=studies.map((s,i)=>`<button role="tab" id="tab-${s.id}" type="button">${s.name}</button>`).join('');
+document.querySelectorAll('#tabs button').forEach((b,i)=>b.addEventListener('click',()=>showStudy(i)));
+let start=0;try{start=+localStorage.getItem('sm-study')||0}catch(e){}
+showStudy(Math.min(start,studies.length-1));
+
+/* ---------- projects ---------- */
+const cats={s:'Strategy & cases',c:'Consumer research',b:'Brand & digital',p:'Product & GTM'};
+const projects=[
+ {k:'s',name:'Agri Matter: crop residue to industry',col:'#087f5b',big:'₹684',sub:'margin per tonne in our team model (23%)',
+  short:'Reliance T.U.P 2026, top 156 of 25,000 teams: a supply platform that gets crop residue to industry at spec, instead of it being burned or rotting.',
+  brief:'India has plenty of biomass. What it lacks is a reliable biomass supply chain: collection is rushed, quality slips in storage, and farmers rarely have a buyer.',
+  did:['Diagnosed three breaks: a 15–20 day field-clearing window, 15–25% storage loss, and only 7% of surveyed farmers with a formal buyer contract','Designed a five-step system: a crop clock, machine pre-booking, local micro-hubs, a main hub with a quality passport and AI quality checks, and smart routing to the right buyer','Routed biomass by quality: dry to pellets and wet to biogas now, fibres and bio-packaging next, hard carbon later','Compared three ways to own the machines for one hub serving 22 villages']
+  ,out:['Partner-FPO ownership came out best: ₹3,000 revenue against ₹2,316 cost per tonne, a ₹684 (23%) margin, helped by the 65% government machine subsidy','The alternatives: ₹271 a tonne if we buy the machines ourselves, and a ₹396 loss if we rent everything','A hub-and-spoke network where village clusters feed micro-hubs, and one main hub matches batches to buyers such as power plants','Every number backed by public sources: CEEW, SAMARTH and the Ministry of Power, ICAR-CIRCOT and NTPC tenders'],team:'Team entry, Reliance T.U.P 2026 · our team made the top 156 of 25,000 · the unit economics are our team’s model, not results'},
+ {k:'s',name:'TVS Eurogrip: mechanics as advocates',col:'#1864ab',big:'10 = 1',sub:'10 verified sales earn 1 tyre credit',
+  short:'Case competition: a system to turn mechanics and puncture shops into Eurogrip advocates, rewarded on verified sales, not on stock.',
+  brief:'TVS Eurogrip × Unstop, Case 04: turn mechanics and puncture shops into trusted Eurogrip advocates who drive profitable, measurable tyre sales.',
+  did:['Spoke to shops on the ground: mechanics asked for compressors and tools, stands and signage, warranty help, zero-upfront stock and faster replenishment','Benchmarked Eurogrip’s EUROSTARZ programme against CEAT and MRF','Found the leak: shops that influence the buyer often don’t stock the tyre, so we separated recommending from owning inventory','Mapped shops on an influence × stock grid: priority, grow, reach and maintain']
+  ,out:['The Connected Advantage System, built on EUROSTARZ instead of a new scheme: Tool Bank, Skill Passport, Pehchaan status and Recommend-to-Ride','Mechanics earn on verified sales: 10 verified sales = 1 tyre credit, tracked on partner-ID invoices','A 90-day pilot (map and baseline, activate, measure and decide) against control shops, scaled only if all four gates improve','Budget kept within 1.5–2.0% of the relevant domestic two-wheeler revenue'],team:'Team entry, TVS Eurogrip × Unstop case competition · waiting on round 2 results · shop feedback is qualitative field notes'},
+ {k:'s',name:'L’Oréal Derma360 partnership',col:'#a61e4d',big:'20',sub:'dermatologists in a 6-month, 2-city pilot',
+  short:'Solo strategy for a case competition’s Medical Track: moving L’Oréal from product supplier to growth partner for dermatology clinics.',
+  brief:'How can L’Oréal earn a lasting place in dermatologists’ clinics, and keep patients coming back for refills?',
+  did:['Designed a five-part partnership: launch support for new dermatologists, a dedicated coordinator, help growing the practice, a refill reward and an always-on refill engine','Built in safeguards: financing through an independent partner, the coordinator through a managed-service model, marketing framed as patient education, and the doctor keeps clinical independence','Mapped what doctors, patients and L’Oréal each get out of it']
+  ,out:['“10 Refills = 1 Clinic Reward”: after 10 verified refills, patients unlock a clinic benefit such as a skin wellness session','A pilot with 20 dispensing dermatologists across 2 cities for 6 months','Success measures: doctors onboarded, active refill clinics, refill repeat rate, patient return visits and product sales per clinic'],team:'Solo · built for a case competition, but I didn’t submit it in time'},
+ {k:'s',name:'Unstop Open Doors',col:'#5c940d',big:'10 lakh',sub:'new users in 30 days, no paid ads (target)',
+  short:'My growth strategy for Unstop’s 1 Million User challenge: a National Hiring League for students from placement-underserved colleges.',
+  brief:'Get 10 lakh new active users in 30 days without paid advertising.',
+  did:['Started from one question: what would students join on their own, and bring their friends to?','Designed a free core journey (discover, prove, prepare, match) with an optional Prep Pass (₹300 solo / ₹200 squad)','Built the employer side as “sell a shortlist, not a sponsorship”: approved vacancies and reserved interview slots','Planned organic growth through campus sales partners, creators, college communities and five-friend Career Squads']
+  ,out:['A 30-day funnel: 16 lakh sign-ups, 12.8 lakh verified and 10.24 lakh activated, assuming 80% validity and 80% activation','A six-month stretch case: ₹2.67 Cr revenue against ₹2.10 Cr costs','Four gates before scaling, including signed employer slots and real activated users'],team:'Solo · I missed the official submission deadline, so I shared the strategy on LinkedIn · all figures are scenarios, not results or employer commitments'},
+ {k:'s',name:'Instamart vs Zepto: why firms follow the crowd',col:'#862e9c',big:'67%',sub:'trust needed before a firm stops discounting',
+  short:'Game Theory project: used coordination games and network effects to explain why Instamart and Zepto keep copying each other.',
+  brief:'Why do Instamart and Zepto keep copying each other, and when is following the crowd a smart move?',
+  did:['Modelled the discount war as a Stag Hunt and the ₹199 standard as a coordination game','Compared network strength with Metcalfe’s law, used only for relative size','Solved a game tree for the Zepto Café launch, and worked out customer lifetime value and market concentration (HHI)']
+  ,out:['Joining the crowd needs only 17% belief, but leaving discounts needs 67% trust: the gap that explains copying','Relative network value: Instamart 3.5× from Swiggy’s reach, Zepto 3.2× from store density','A loyal own-brand buyer is worth about 2× a normal customer (₹260 vs ₹132)','Advice for each: Instamart should follow on standards, not discounts; Zepto should keep its density lead'],team:'Team of 4, Game Theory for Strategic Thinking (Dr. Anant Deogaonkar)'},
+ {k:'s',name:'Rajasthan Royals pressure ranking',col:'#1c3d6e',big:'765',sub:'matches analysed to rank players under pressure',
+  short:'Rajasthan Royals SupeRR Selector, Round 1: a pressure ranking of T20 batters and bowlers, tested on unseen 2026 matches.',
+  brief:'Who holds up under pressure, and does the answer change if we follow the next six balls?',
+  did:['Defined five pressure situations before the ball is bowled','Scored players against peers and against their usual selves','Checked the method on unseen 2026 matches'],
+  out:['Top batter Nicholas Pooran (72.5), top bowler Noor Ahmad (70.7)','Bowling picks beat other bowlers by 53.1 credits per 100 balls in 2026; batting was inconclusive'],team:'Rajasthan Royals SupeRR Selector, Season 2 · Round 1 report · built only on RR’s supplied case pack'},
+ {k:'b',name:'Blue Heaven Cosmetics',col:'#d6336c',big:'4x',sub:'Instagram audit and growth plan',
+  short:'Audited a 50-year-old beauty brand’s Instagram against SUGAR and Lakmé, and built a creator-led growth campaign.',
+  brief:'Blue Heaven has a 50-year legacy but trails SUGAR by 10x on Instagram. Why, and how does it catch up?',
+  did:['Audited the last 100 posts by format: static, carousel, Reels, influencer, UGC and festive','Compared engagement rates and benchmarked against SUGAR, Lakmé, Plum and Kay Beauty','Built a SWOT and a growth roadmap focused on Tier-2 and Tier-3 cities'],
+  out:['Found Reels earn about 1.0–1.1% engagement vs 0.14–0.20% for static posts, roughly 4x','Pitched “50 Cities, 50 Faces”: a new local face from a new city every week for 52 weeks','Proposed local community meet-ups, campus pop-ups and a shade-match tutorial series'],team:'Team project, Social Media Marketing'},
+ {k:'c',name:'Apparel channel study',col:'#1a3ad6',big:'46',sub:'Consumers surveyed',
+  short:'Surveyed 46 shoppers on where they buy clothes and why, and turned the data into channel recommendations.',
+  brief:'Online is growing, but what actually decides where people buy apparel?',
+  did:['Designed and ran a consumer survey (n = 46)','Analysed shopping frequency, preferred channel, choice drivers and the final decision factor','Looked at how discounts and satisfaction shape channel choice'],
+  out:['43.5% prefer online, and 67.4% have shifted from offline to online','Variety (67.4%), convenience (60.9%) and price (58.7%) drive channel choice','Quality (32.6%) beats price (28.3%) at the final decision'],team:'Team project, Channel Management'},
+ {k:'c',name:'Colgate consumer study',col:'#e03131',big:'19',sub:'Interviews with dentists and consumers',
+  short:'Studied why people skip brushing twice a day, mapped the buying journey and proposed a new product.',
+  brief:'Most people know they should brush twice a day. Why don’t they, and can a product fix that?',
+  did:['Interviewed 7 dentists and 12 consumers, and ran a survey','Mapped the buying journey, the influencers and what satisfies or frustrates users','Benchmarked Colgate against Sensodyne, Closeup and Pepsodent'],
+  out:['Proposed a glow-in-the-dark night toothpaste for kids','Proposed a 2-in-1 combo pack, with trial and monthly pack pricing'],team:'Team project'},
+ {k:'c',name:'D-Mart in-store study',col:'#2b8a3e',big:'Shelf',sub:'Placement, pricing and layout',
+  short:'Studied how shelf placement, branding, pricing and store layout shape what shoppers notice and choose.',
+  brief:'How does a value retailer use its shelves and layout to steer what people buy?',
+  did:['Visited D-Mart and observed product placement and shelf structure','Studied branding, pricing and how the store is laid out','Looked at how all of this influences shopper behaviour'],
+  out:['A clear picture of how shelf position and layout guide shopper choice'],team:'Field study'},
+ {k:'c',name:'Dinshaw’s Dairy Foods industry visit',col:'#1f6f8b',big:'4',sub:'steps in the dairy value chain, seen on the ground',
+  short:'Industry visit report on Dinshaw’s ice cream plant at Butibori MIDC: how operations decide whether the brand promise reaches the customer.',
+  brief:'What does a dairy plant teach a marketing student about the brand?',
+  did:['Visited the plant on 1 Oct 2026 and mapped the value chain','Applied STP and the marketing mix to the portfolio'],
+  out:['Three suggestions: occasion-based communication, SKU-level availability data and a heritage-plus-innovation story'],team:'Individual industry visit report · MBA first year · faculty guide Dr. Himanshu M. Shukla'},
+ {k:'p',name:'NEXUS Nano Guardian',col:'#0c8599',big:'n=80',sub:'Survey behind a health product',
+  short:'Designed a preventive health product, from finding the unmet need to positioning, the 7Ps and premium pricing.',
+  brief:'Healthcare is reactive. Could a product catch disease before symptoms appear, and who would buy it?',
+  did:['Validated the need with a survey of 80 people and WHO reports','Defined STP: urban, health-conscious adults 30+ and high-risk families','Built the full 7P marketing mix, with doctors, hospitals and corporate wellness as channels'],
+  out:['A product concept combining nanobots, a wearable, an app and AI analysis','Tiered pricing: ₹49,999 a year for individuals and ₹1,29,999 for families'],team:'Team of 5, Essentials of Marketing Management'},
+ {k:'p',name:'WARENEX AI',col:'#5f3dc4',big:'250',sub:'Target picks per hour, up from 120',
+  short:'Built a B2B sales proposal for Flipkart on AI warehouse robotics, with an ROI case and a 12-week pilot.',
+  brief:'Flipkart doesn’t need more automation. It needs flexible capacity for demand spikes. How do you sell that?',
+  did:['Diagnosed three bottlenecks: worker travel time, demand spikes and SKU complexity','Framed the product as a system: robots, AI picking, a control tower and analytics','Planned a 12-week rollout, from site diagnostic to go-live'],
+  out:['Projected pilot targets: 120 to 250 picks per hour, walking down from 8–10 km to under 2 km a shift','Pilot of 100 robots and 10 stations over 12 weeks'],team:'Team project, Sales Management · the targets are projected pilot assumptions, not measured results'},
+ {k:'p',name:'LOOP',col:'#e8590c',big:'3',sub:'Product tiers, free to enterprise',
+  short:'Built a 4P go-to-market for an AI tool that spots workplace burnout early, with a signature campaign.',
+  brief:'Companies spend more than ever on wellness, yet employees keep disengaging. Can burnout be caught early?',
+  did:['Defined STP, starting with mid-size tech and professional-services firms','Designed three product tiers and freemium-to-enterprise pricing','Planned product-led growth through Slack and Teams, enterprise sales and partners'],
+  out:['“The Crack Meter”: a live, anonymised burnout index on billboards, like an AQI reading for stress','A yearly data-led index report for thought leadership'],team:'Digital Marketing project'}
+];
+const brandOf={'Rajasthan Royals pressure ranking':'Rajasthan Royals','Dinshaw’s Dairy Foods industry visit':'Dinshaw’s Dairy Foods','Agri Matter: crop residue to industry':'Reliance T.U.P 2026','TVS Eurogrip: mechanics as advocates':'TVS Eurogrip × Unstop','L’Oréal Derma360 partnership':'L’Oréal','Unstop Open Doors':'Unstop','Instamart vs Zepto: why firms follow the crowd':'Swiggy Instamart · Zepto','Blue Heaven Cosmetics':'Blue Heaven vs SUGAR, Lakmé','Apparel channel study':'Online vs offline retail','Colgate consumer study':'Colgate','D-Mart in-store study':'D-Mart','NEXUS Nano Guardian':'Own product concept','WARENEX AI':'Flipkart (class pitch)','LOOP':'Own product concept'};
+const pal=[['#ff7a59',1],['#c3b1ff',1],['#2a2138',0],['#ece5ff',1],['#ffb49e',1]];
+projects.forEach((p,i)=>{p.brand=brandOf[p.name]||'';const c=pal[i%5];p.col=c[0];p.lt=c[1];});
+const deckOf={"Agri Matter: crop residue to industry": {"t": "decks/thumb-tup.jpg", "f": ["decks/tup-1.jpg", "decks/tup-2.jpg", "decks/tup-3.jpg", "decks/tup-4.jpg", "decks/tup-5.jpg", "decks/tup-6.jpg"]}, "TVS Eurogrip: mechanics as advocates": {"t": "decks/thumb-eurogrip.jpg", "f": ["decks/eurogrip-1.jpg"]}, "L’Oréal Derma360 partnership": {"t": "decks/thumb-loreal.jpg", "f": ["decks/loreal-1.jpg"]}, "Unstop Open Doors": {"t": "decks/thumb-unstop.jpg", "f": ["decks/unstop-1.jpg", "decks/unstop-2.jpg", "decks/unstop-3.jpg", "decks/unstop-4.jpg", "decks/unstop-5.jpg"]}, "Instamart vs Zepto: why firms follow the crowd": {"t": "decks/thumb-zepto.jpg", "f": ["decks/zepto-1.jpg", "decks/zepto-2.jpg", "decks/zepto-3.jpg", "decks/zepto-4.jpg", "decks/zepto-5.jpg", "decks/zepto-6.jpg", "decks/zepto-7.jpg", "decks/zepto-8.jpg", "decks/zepto-9.jpg", "decks/zepto-10.jpg", "decks/zepto-11.jpg", "decks/zepto-12.jpg", "decks/zepto-13.jpg", "decks/zepto-14.jpg", "decks/zepto-15.jpg", "decks/zepto-16.jpg", "decks/zepto-17.jpg", "decks/zepto-18.jpg", "decks/zepto-19.jpg", "decks/zepto-20.jpg"]}, "Blue Heaven Cosmetics": {"t": "decks/thumb-blue.jpg", "f": ["decks/blue-1.jpg", "decks/blue-2.jpg", "decks/blue-3.jpg", "decks/blue-4.jpg", "decks/blue-5.jpg", "decks/blue-6.jpg"]}, "Apparel channel study": {"t": "decks/thumb-channel.jpg", "f": ["decks/channel-1.jpg", "decks/channel-2.jpg", "decks/channel-3.jpg", "decks/channel-4.jpg", "decks/channel-5.jpg", "decks/channel-6.jpg", "decks/channel-7.jpg", "decks/channel-8.jpg", "decks/channel-9.jpg", "decks/channel-10.jpg"]}, "Colgate consumer study": {"t": "decks/thumb-cb.jpg", "f": ["decks/cb-1.jpg", "decks/cb-2.jpg", "decks/cb-3.jpg", "decks/cb-4.jpg", "decks/cb-5.jpg", "decks/cb-6.jpg", "decks/cb-7.jpg", "decks/cb-9.jpg", "decks/cb-10.jpg"]}, "NEXUS Nano Guardian": {"t": "decks/thumb-nano.jpg", "f": ["decks/nano-1.jpg", "decks/nano-2.jpg", "decks/nano-3.jpg", "decks/nano-4.jpg", "decks/nano-5.jpg", "decks/nano-6.jpg", "decks/nano-7.jpg", "decks/nano-8.jpg", "decks/nano-9.jpg", "decks/nano-10.jpg", "decks/nano-11.jpg", "decks/nano-12.jpg", "decks/nano-13.jpg"], "tabs": [["Marketing deck", ["decks/nano-1.jpg", "decks/nano-2.jpg", "decks/nano-3.jpg", "decks/nano-4.jpg", "decks/nano-5.jpg", "decks/nano-6.jpg", "decks/nano-7.jpg", "decks/nano-8.jpg", "decks/nano-9.jpg", "decks/nano-10.jpg", "decks/nano-11.jpg", "decks/nano-12.jpg", "decks/nano-13.jpg"]], ["Digital marketing deck", ["decks/nexus2-1.jpg", "decks/nexus2-2.jpg", "decks/nexus2-3.jpg", "decks/nexus2-4.jpg", "decks/nexus2-5.jpg", "decks/nexus2-6.jpg", "decks/nexus2-7.jpg", "decks/nexus2-8.jpg", "decks/nexus2-9.jpg", "decks/nexus2-10.jpg"]]]}, "WARENEX AI": {"t": "decks/thumb-sales.jpg", "f": ["decks/sales-1.jpg", "decks/sales-2.jpg", "decks/sales-3.jpg", "decks/sales-4.jpg", "decks/sales-5.jpg", "decks/sales-6.jpg", "decks/sales-7.jpg", "decks/sales-8.jpg", "decks/sales-9.jpg", "decks/sales-10.jpg", "decks/sales-11.jpg"]}, "LOOP": {"t": "decks/thumb-loop.jpg", "f": ["decks/loop-1.jpg", "decks/loop-2.jpg", "decks/loop-3.jpg", "decks/loop-4.jpg", "decks/loop-5.jpg", "decks/loop-6.jpg", "decks/loop-7.jpg", "decks/loop-8.jpg", "decks/loop-9.jpg", "decks/loop-10.jpg", "decks/loop-11.jpg", "decks/loop-12.jpg"]}, "Rajasthan Royals pressure ranking": {"t": "decks/thumb-rr.jpg", "f": ["decks/rr-1.jpg", "decks/rr-2.jpg", "decks/rr-3.jpg", "decks/rr-4.jpg", "decks/rr-5.jpg", "decks/rr-6.jpg", "decks/rr-7.jpg"]}, "Dinshaw’s Dairy Foods industry visit": {"t": "decks/thumb-dinshaw.jpg", "f": ["decks/dinshaw-2.jpg", "decks/dinshaw-3.jpg", "decks/dinshaw-4.jpg", "decks/dinshaw-5.jpg", "decks/dinshaw-6.jpg", "decks/dinshaw-7.jpg", "decks/dinshaw-8.jpg", "decks/dinshaw-9.jpg", "decks/dinshaw-10.jpg", "decks/dinshaw-11.jpg"]}};
+const LONG={
+'Agri Matter: crop residue to industry':{
+ glance:[['Top 156','of 25,000 teams'],['₹684','margin per tonne (23%)'],['22','villages served by one hub'],['5','steps from field to buyer']],
+ sec:[
+ {h:'The context',p:['Reliance T.U.P is a national competition that asks students to solve a real problem with a business that could actually run. Our team picked crop residue: the straw and stubble left on fields after harvest.','India has plenty of biomass. What it lacks is a reliable biomass supply chain. Farmers have a very short window to clear their fields before the next crop, the residue loses quality while it sits in storage, and most farmers have no buyer lined up. So a lot of it is burned or left to rot, even though power plants, biogas plants and material makers need exactly this feedstock.']},
+ {h:'The problem we diagnosed',p:['We traced the failure to three breaks in the chain, each backed by public research from CEEW:'],li:['Time: farmers get only a 15–20 day window to clear the field, so collection is rushed and machines are scarce exactly when everyone needs them.','Quality: 15–25% of the material is lost in storage, and incoming moisture can be as high as 40%, which makes it hard to meet an industrial buyer’s specification.','Market: only about 7% of surveyed farmers had a formal buyer contract. Without a buyer, there is no reason to collect carefully.']},
+ {h:'What we built: Agri Matter',p:['Agri Matter is a supply platform, not a factory. Its job is to turn scattered crop residue into traceable, specification-ready industrial feedstock. The idea in one line: predict early, preserve locally, route intelligently. It works in five steps:'],li:['Crop clock: map the crop, the farmer, the expected harvest and the residue-release window before the peak season, so we know where, what and when.','Machine orchestration: pre-book balers, loaders and transport before the harvest bottleneck hits.','Local micro-hubs: check, grade, stabilise and preprocess the residue close to the farm, so quality is protected before any long-distance movement.','Main hub with a quality passport: every batch gets a passport (crop, moisture, weight, contamination, batch ID, storage age), and an AI quality engine flags deterioration risk, prioritises urgent lots and checks the buyer’s spec.','Smart routing: the right batch goes to the right process and the right buyer.']},
+ {h:'One residue stream, many destinations',p:['A key idea in our pitch was that quality should decide the route. The same bale of paddy straw can end up in very different places:'],li:['Dry, spec-compliant material (≤14% moisture) goes to pellets for power plants and industrial boilers. This is the volume engine, available now.','Wet but suitable material goes to compressed biogas instead of being forced through costly drying. Also a volume engine, available now.','Fibre- and cellulose-rich material can later go to natural fibres, nanocellulose and bio-packaging. This is the margin engine.','Qualified future precursors could feed hard carbon and advanced bio-composites. This is strategic optionality for later.'],after:'As we put it on the slide: we do not build five factories on Day 1. We build one supply platform that unlocks higher-value uses step by step. The business scales twice: first in tonnes, then in value per tonne.'},
+ {h:'How the network grows',p:['Farm clusters of 5–6 villages feed local micro-hubs. Micro-hubs feed one Agri Matter main hub, which consolidates, issues quality passports, monitors with AI and dispatches to industrial buyers. The roadmap goes from one micro-hub cluster to a district network, then multiple main hubs, then a state and multi-state platform.','For scale, we used SAMARTH’s estimate of about 70 million tonnes a year of raw biomass needed under a 7% co-firing scenario, clearly labelled as a benchmark and not as the current national mandate. For a real demand signal, we pointed to NTPC’s 2026 biomass-pellet procurement, which included Gadarwara in Madhya Pradesh.']},
+ {h:'The unit economics',p:['We modelled one hub serving 22 villages and selling 4,089 tonnes at ₹3,000 a tonne. The cost of one tonne broke down as diesel ₹1,009, delivery to buyer ₹315, repairs ₹266, people ₹302, machines and yard ₹196, and admin, insurance and land ₹228: a total of ₹2,316.','Then we compared three ways to own the machines:'],li:['Buy through a partner FPO (recommended): ₹2,316 a tonne, because the government pays 65% of the machine cost under the CRM guidelines. Margin: ₹684 a tonne, or 23%.','Buy the machines ourselves: ₹2,729 a tonne, since companies get no subsidy. Margin: ₹271 a tonne.','Rent everything: ₹3,396 a tonne, a loss of ₹396 a tonne, so this only makes sense in a pilot year.'],after:'The lesson for us: the ownership structure changes the economics more than any single cost line.'},
+ {h:'Evidence',p:['Every number in the deck is tied to a public source: CEEW on paddy straw storage and Punjab crop residue management, SAMARTH and the Ministry of Power on pellet specifications and co-firing, Idaho National Laboratory on rapid feedstock screening, the Danish Technological Institute on wet-straw preservation, ICAR-CIRCOT on nanocellulose, packaging and fibre products, Reliance Industries’ annual report on hard carbon, and NTPC’s procurement notice. The unit economics come from our own team model.']},
+ {h:'Outcome and what I learned',p:['Our team made the top 156 out of about 25,000 teams. The biggest thing I took away is that in agri supply chains the hard part is not the end product, it is reliability: getting the right quality, at the right time, to a buyer who has already said yes. I also learned how much a business model can change just by asking who owns the assets.']}
+ ]},
+'TVS Eurogrip: mechanics as advocates':{
+ glance:[['10 = 1','verified sales to 1 tyre credit'],['90 days','pilot before any scale-up'],['50 + 50','pilot and control mechanics'],['1.5–2.0%','budget cap of relevant revenue']],
+ sec:[
+ {h:'The brief',p:['TVS Eurogrip and Unstop ran a national case competition. We took Case 04: turn mechanics and puncture shops into trusted Eurogrip advocates who drive profitable, measurable two-wheeler tyre sales.','The reason this matters: when a rider’s tyre is punctured or worn out, the mechanic is often the person who decides which brand goes on. Winning the mechanic’s trust can be worth more than an ad.']},
+ {h:'What we found on the ground',p:['We spoke to shops directly before building anything. Mechanics asked for compressors and tools, stands and signage, warranty help, zero-upfront stock, about 30-day credit terms and faster replenishment. CEAT was more visible in shops, and MRF was often bought through retail. These were qualitative field notes, not a survey.','We also benchmarked the competition: Eurogrip’s own EUROSTARZ programme, MRF’s 1,000+ T&S franchises with trained technicians, and mechanic programmes from CEAT, Castrol and Veedol.']},
+ {h:'Diagnosing the leak',p:['Our key insight was that advocacy breaks between preference and purchase. A mechanic may like Eurogrip but not stock it, and a shop that influences the buyer often does not hold the inventory. So we separated recommending a tyre from owning stock. In our words: we don’t need every mechanic to stock Eurogrip, we need every relevant mechanic to recommend it, and a network that fulfils it.','We then mapped shops on an influence × stock grid: A Priority (high influence, stocks Eurogrip), B Grow (tools, skills and referral), C Reach (stocks, but needs advanced tools and an SKU plan) and D Maintain (basic support, upgrade on proof).']},
+ {h:'The solution: the Connected Advantage System',p:['Instead of launching a new scheme, we extended EUROSTARZ with four pillars:'],li:['Tool Bank: access to tools, not gifts. A compressor and two-wheeler tyre changer at an anchor hub, about ₹1.25–1.50 lakh per hub, shared by nearby shops.','Skill Passport: local-language modules on sizing, safe mounting, tubeless repair and warranty, with practical checks that unlock advanced tools.','Pehchaan status: earned, visible status from Member to Skill-verified to Ustaad hub, with a badge, fitment guide and approved fascia and stand.','Recommend-to-Ride: the mechanic messages the size and location on WhatsApp, the dealer confirms SKU, price and ETA, and the sale is tracked on an invoice under the partner ID. 10 verified sales earn 1 tyre credit.']},
+ {h:'How it gets delivered',p:['A national office sets standards, procurement, fitment content and measurement. Regional distributors handle demand data, own the tool bank and run replenishment. Anchor dealers and hubs share tools and confirm stock. Mechanics, both stocking and non-stocking, advise, fit and refer.','The default is referral, so the mechanic carries no stock risk and keeps the customer and the fitment labour. Opt-in micro-stock of 2–4 SKUs on serial-tracked consignment is offered only to high-footfall shops.']},
+ {h:'The 90-day proof',p:['We designed the pilot so that it can fail cheaply and honestly:'],li:['Days 1–30, map and baseline: pick 2–3 contrasting clusters, classify stockists and non-stockists, and record recommendation share, SKU gaps and tool needs.','Days 31–60, activate: train, open the tool hub, award earned status, start dealer-confirmed referrals and capped micro-stock.','Days 61–90, measure and decide: reconcile invoices against control shops and audit tool use, fill rate, stockouts and retention.','Scale: 50 pilot mechanics against 50 matched control shops, 20 micro-stock points, 5 anchor stockists and 1 shared tool hub, tested across three arms: business as usual, tools plus skills, and the full system.'],after:'We scale only if all four gates improve.'},
+ {h:'Budget and economics',p:['The budget is capped at 1.5–2.0% of the relevant domestic two-wheeler business revenue, not group revenue, split 40% tools, 20% skills, 15% visibility, 15% referral, 5% audit and 5% buffer. Net contribution = (extra tyres vs control × contribution per tyre) − full cost. Break-even per hub = (hub + training cost) ÷ contribution per tyre.','KPIs: recommendation share, referral-to-invoice rate, order-to-delivery time, stockout rate, shelf availability, warranty turnaround, day 60–90 retention and change in contribution. Guardrails include asset and booking logs, partner-ID and invoice audits, dealer territory rules, stock caps and safety training. No exclusivity, quotas or unsafe fitment: customer choice comes first.']},
+ {h:'Status and what I learned',p:['This was a team entry and we are waiting on the round 2 results. What I learned: incentives should reward the behaviour you actually want. Paying mechanics on verified sales, not on stock they carry, keeps the scheme honest and measurable.']}
+ ]},
+'L’Oréal Derma360 partnership':{
+ glance:[['20','dispensing dermatologists'],['2','cities in the pilot'],['6 months','pilot length'],['10 = 1','refills to a clinic reward']],
+ sec:[
+ {h:'The brief',p:['This was for the Medical Track of a case competition: how can L’Oréal earn a lasting place in dermatologists’ clinics, and keep patients coming back for refills? I built the whole strategy on my own.']},
+ {h:'The core idea',p:['Move L’Oréal from product supplier to clinic growth partner. If the clinic grows, product sales and refills grow with it. I called the programme Derma360 and designed it as a cycle: L’Oréal supports the clinic’s growth, the doctor gains business value, the doctor stocks and prioritises L’Oréal, patients buy and refill, patients return to the clinic, the clinic earns more from services and products, and L’Oréal gains repeat revenue and loyalty.']},
+ {h:'The five parts of the partnership',li:['Launch support for new dermatologists: help with clinic setup and aesthetic equipment, with financing through an independent NBFC partner. This makes L’Oréal attractive to early-stage dermatologists without direct compliance risk.','A dedicated coordinator: a trained person, deployed through a managed-service model, who handles dispensing, refill tracking, reminders, patient education and inventory. This reduces the clinic’s workload and makes sure refills actually happen.','Grow the doctor’s practice: compliant marketing support such as awareness campaigns, educational digital content, patient leads and clinic visibility on search and maps.','10 Refills = 1 Clinic Reward: after 10 verified L’Oréal refills, the patient unlocks a clinic benefit such as a cosmetic or skin wellness session. Patients get real value, doctors get future service customers and L’Oréal gets repeat sales.','An always-on refill engine: the clinic stocks, the patient buys and uses, refills drive return visits, and the relationship keeps repeating.']},
+ {h:'Keeping it compliant',p:['Pharma-style partnerships with doctors need care, so I built safeguards into the structure:'],li:['Financing is handled by an independent third party.','The coordinator is deployed through a managed-service model.','Marketing support is framed as patient education and clinic growth help.','The reward is run as a clinic loyalty benefit.','The doctor keeps full clinical independence.']},
+ {h:'Why it works for everyone',li:['For doctors: better clinic growth, operational support, repeat product revenue, potential service conversions and less execution burden.','For patients: savings on refills, convenience, a loyalty benefit after 10 refills and continuity with a dermatologist they trust.','For L’Oréal: repeat refill revenue, stronger loyalty from dermatologists, better execution of the refill model, improved brand loyalty and more sustainable refill adoption.']},
+ {h:'Pilot and success metrics',p:['A pilot with 20 dispensing dermatologists in 2 cities for 6 months, focused on L’Oréal’s dermatologist-friendly skincare range, to test refill adoption, repeat rate and clinic economics.','I would judge it on: dermatologists onboarded, percentage of active refill clinics, refill repeat rate, patient return frequency, product sales per clinic, service conversions from the loyalty reward, average monthly refill volume and doctor retention and satisfaction.']},
+ {h:'Status and what I learned',p:['I built this for a case competition but didn’t submit it in time. I’m keeping it here because the thinking still holds. The main lesson: in a professional channel like dermatology, you win by making the professional more successful, not by pushing more product at them.']}
+ ]},
+'Unstop Open Doors':{
+ glance:[['10 lakh','new active users in 30 days (target)'],['₹0','paid advertising'],['60','employers in the 6-month case'],['9,000','reserved interviews (target)']],
+ sec:[
+ {h:'The challenge',p:['Unstop’s 1 Million User challenge asked for a plan to get 10 lakh new active users in 30 days without paid advertising.','Most growth plans start with “how do we convince people to join?”. I started with a different question: what would be so valuable that students join on their own and bring their friends along?']},
+ {h:'The insight',p:['India doesn’t lack talent. It lacks equal access to career opportunities. Thousands of ambitious students study at colleges where their dream companies may never come for placements. That gap became the idea: Unstop Open Doors, a National Hiring League. In one line: talent is everywhere, access is not, and your college should not be your limit.']},
+ {h:'The product engine: one entry, more than one shot',p:['Instead of another one-off hiring challenge, I designed a six-month, skills-first journey in four steps:'],li:['Discover: a free account with role preferences.','Prove: aptitude and skill assessments.','Prepare: a scorecard and a learning pathway.','Match: verified vacancies and repeat interview chances.'],after:'The core is free. An optional Prep Pass costs ₹300 solo or ₹200 per person in a squad. No fee buys employer access. Over six months students get ongoing role matching, chances to reassess, and a free monthly skill-prize challenge for those who don’t make the final list.'},
+ {h:'The employer engine: sell a shortlist, not a sponsorship',p:['Companies bring approved vacancies and Unstop brings role-matched, assessed candidates. Each employer commits to approved requisitions (role, stipend, location, eligibility) and reserved interview slots with a named HR owner, a timeline and a response SLA. Unstop screens, matches and schedules: a delivery guarantee.','The six-month capacity target was 60 employers, 600 vacancies and 9,000 reserved interviews. Nothing gets promoted until there are 10 signed anchor employers and 300–500 real interview slots.']},
+ {h:'The organic acquisition system',p:['Five-friend Career Squads turn ambition into distribution, and performance-based roles turn sharing into career experience. The 30-day stretch funnel:'],li:['Sales partners: 4,000 campus partners × 200 verified conversions = 8.0 lakh.','Marketing creators: 1,000 creators × 250 = 2.5 lakh, through short-form content with attribution.','College communities: 500 communities × 500 = 2.5 lakh, through placement-cell distribution.','Career Squad referrals: 3.0 lakh incremental. Bring 4 friends and everyone saves ₹100.'],after:'That gives 16 lakh gross sign-ups, 12.8 lakh verified new users and 10.24 lakh activated, assuming 80% validity and 80% activation. Partners and creators get certificates that show real results, and top performers may be considered for verified interviews.'},
+ {h:'Execution and financial control',p:['30 days to prove, six months to compound:'],li:['Days 1–7, validate: 10 anchor employers and 50,000 activated users.','Days 8–14, activate: launch Career Squads, 2 lakh cumulative.','Days 15–21, scale: back the winning channels, 5 lakh cumulative.','Days 22–30, close: 10 lakh activated target.'],after:'The six-month stretch case showed ₹2.67 crore revenue against ₹2.10 crore costs, a model balance of +₹56.8 lakh. Four non-negotiable gates come before scaling: signed employer slots, real activated users, funded monthly prizes and free, merit-based hiring.'},
+ {h:'Status and what I learned',p:['I worked on this solo. I missed the official submission deadline, so I shared the thinking on LinkedIn instead. All figures are scenarios and targets, not results or employer commitments. The lesson for me: on a two-sided platform, you have to secure the harder side (here, employers) before you spend effort growing the easier side.']}
+ ]},
+'Instamart vs Zepto: why firms follow the crowd':{
+ glance:[['67%','trust needed to stop discounting'],['17%','belief needed to join the ₹199 standard'],['2×','value of a loyal own-brand buyer'],['3,665','HHI of the top three, FY26']],
+ sec:[
+ {h:'The question',p:['For our Game Theory for Strategic Thinking course, our team of four asked: why do Swiggy Instamart and Zepto keep copying each other, and when is following the crowd actually a smart move?']},
+ {h:'The market',p:['Quick commerce delivers groceries in minutes from small neighbourhood dark stores. It was a $13 billion market in FY26, expected to reach $90 billion by FY31, and the top three apps handle almost all orders.'],li:['Blinkit, the leader: 46.6% of the top three’s orders, 2,751 dark stores and ₹184 crore adjusted EBITDA in the September 2026 quarter, the only profitable one.','Swiggy Instamart, the ecosystem player: 1,240 dark stores in 133 cities, 14.8 million monthly transacting users, a ₹708 average order and 27.8 million users across Swiggy’s services.','Zepto, the focused challenger: 1,139 dark stores in 66 cities, 640 million orders in FY26 (nearly double FY25), 2,140 orders per store per day and a ₹387 average basket.']},
+ {h:'Model 1: the discount war as a Stag Hunt',p:['If both firms stop discounting, both do best (payoff 4, 4). If both keep discounting, both get 2. But if one stops and the other doesn’t, the one who stopped gets 0. So stopping is payoff-dominant but keeping discounts is risk-dominant. Solving 4p ≥ 2 + p gives p ≥ 2/3: each firm needs about 67% confidence that the other will also stop before stopping is the better choice.','By contrast, joining a shared standard like the ₹199 free-delivery threshold works as a focal point and needs only about 17% belief.']},
+ {h:'Model 2: network effects',p:['Metcalfe’s law says a network’s value grows with the square of its users. It overstates real value, so we used it only to compare relative size:'],li:['Instamart’s edge is ecosystem reach: 27.8 million Swiggy users ÷ 14.8 million Instamart users = 1.88, and 1.88² ≈ 3.5×.','Zepto’s edge is local density: 2,140 ÷ 1,192 orders per store per day = 1.80, and 1.80² ≈ 3.2×.','Brands follow the crowd: Zepto’s orders grew 4.8× while its ad revenue grew 33.4×, an elasticity of about 2.2. Each 1% rise in orders came with about 2.2% more brand ad money.']},
+ {h:'Critical mass and concentration',p:['Instamart opens a new store when one crosses about 2,000 orders a day. Instamart was at 60% of that level and Zepto was already past it. At company level, Instamart needed about 2.3× its scale to break even.','We also calculated the HHI of the top three from order shares: 3,429 in FY24, 3,526 in FY25 and 3,665 in FY26. Anything above 1,800 counts as highly concentrated, and it was rising mostly because Blinkit’s share was growing, pushing the two challengers to match the leader.']},
+ {h:'The Zepto Café game tree',p:['Solved by backward induction: if Zepto launches a café, Instamart copies (2 > 1). Zepto expects to be copied and still launches (3 > 2). Equilibrium: Launch, Copy.','Then we checked it against what really happened. Zepto Café scaled nationally, and Blinkit Bistro, Swiggy Snacc and Zomato Quick all launched within weeks of Zepto’s strong numbers: an information cascade. Later, cafés were paused, Zomato Quick and Swiggy Snacc shut, and Bistro reported losses. The copying was predictable; the payoff was not.']},
+ {h:'Retention and lifetime value',p:['Using CLV = m × r ÷ (1 + d − r), with ₹90 monthly contribution and a 1% monthly discount rate, a normal customer at 60% retention is worth about ₹132. A buyer of Instamart’s own brand No!ce, at a reported 75% retention, is worth about ₹260: roughly double. That explains why both challengers invest in lock-in tools like private labels, cafés and memberships.']},
+ {h:'Conclusion and recommendations',p:['Firms follow the crowd because it is usually rational: joining needs only 17% belief, but leaving needs 67% trust. Following becomes a trap when copying discounts locks both firms into losses, when success isn’t proven yet, or when it ignores the firm’s own economics.'],li:['Instamart: follow on standards, not on discounts; use the Swiggy ecosystem as a moat; scale No!ce; raise orders per store towards 2,000.','Zepto: keep the density lead; let brand ad money fund customer value; win repeat orders with Café and Daily Good; use IPO discipline as a commitment device.'],after:'Our final line: following the crowd keeps a firm in the game, but only differentiation lets it win.'},
+ {h:'What I learned',p:['Game theory gave me a way to explain behaviour that looks irrational from outside. Once you write down the payoffs and the beliefs each side needs, copying a competitor starts to look like a reasonable bet rather than a lack of ideas.']}
+ ]},
+'Blue Heaven Cosmetics':{
+ glance:[['297K','Instagram followers'],['10×','gap to SUGAR'],['~4×','Reels vs static engagement'],['52','weeks of 50 Cities, 50 Faces']],
+ sec:[
+ {h:'The brand',p:['Blue Heaven was founded in 1974 by Charanjit and Gurnam Singh and acquired by Esme Consumer (Samara Capital) in 2019. Its promise is affordable, everyday glamour for Indian women, with the line “Har Look Mein Surprise”. It has 297K Instagram followers, 4,440 feed posts and 107K Facebook followers.','The problem: despite a 50-year legacy, it trails the category leader SUGAR Cosmetics (3 million followers) by about 10×, and competes for Instagram attention with SUGAR, Lakmé, Plum and Kay Beauty.']},
+ {h:'What we did',p:['For our Social Media Marketing project, our team audited the brand’s Instagram in detail:'],li:['Broke down the last 100 posts by format: static posts 24%, carousels 20%, Reels 18%, influencer content 13%, UGC 7% and festive 5%.','Compared engagement rates by format.','Reviewed its influencer model: 40+ creators, and a 30-creator “Makeup Influencer Party” in Patna with ambassador Radhikka Madan.','Built a SWOT and a growth roadmap.']},
+ {h:'What we found',li:['Reels were the top performer at about 1.0–1.1% engagement, roughly 4× the 0.14–0.20% of static posts.','Product-tag posts were the second-best format, because they read as genuine recommendations and drive saves and shares.','Static product catalogue shots had the lowest engagement and are useful only for the grid.','The biggest gap was educational content: almost no tutorials on shade matching or application for budget buyers.']},
+ {h:'Our campaign: 50 Cities, 50 Faces',p:['To celebrate 50 years, feature one new local face from one new Indian city every week for 52 weeks.'],li:['A then-and-now Reel: sepia archive footage turning into bright present-day looks.','High-trust micro and nano regional creators, with Radhikka Madan anchoring the launch and milestone films.','Local “Beauty Circles”: turn the Patna event model into weekly regional community meet-ups and campus pop-ups.','A “Shade-Match Science” tutorial series to fill the education gap.','#50Cities50Faces and #HarLookMeinSurprise, with a standing UGC prompt and monthly rewards.']},
+ {h:'SWOT in short',p:['Strengths: 50 years of trust, a cost-efficient micro-influencer model and a first-mover community advantage in Tier-2 and Tier-3 cities. Weaknesses: a 10× follower gap, reliance on low-converting static posts and no tutorial content. Opportunities: shift the mix to Reels, take the Patna model national and turn the heritage into a story competitors can’t copy.']},
+ {h:'Team and what I learned',p:['Team project with Anshika Singh, Avni Tiwari and Harsh Pandey. My takeaway: a legacy brand doesn’t need to act younger, it needs to tell its age as a story, in the formats people actually watch.']}
+ ]},
+'Apparel channel study':{
+ glance:[['46','consumers surveyed'],['43.5%','prefer online'],['67.4%','shifted offline to online'],['87%','satisfied with their channel']],
+ sec:[
+ {h:'The question',p:['For Channel Management, our team asked: online is growing, but what actually decides where people buy clothes? We compared online apps and websites, brand outlets and malls, local stores and street markets.']},
+ {h:'The sample',p:['We surveyed 46 consumers. The sample skews young: 71.7% were aged 18–25, 71.7% were students, and 69.6% were male. We read every insight in that context.']},
+ {h:'What we found',li:['Apparel shopping is periodic, not routine: 47.85% buy monthly and 41.34% occasionally, so nearly 9 in 10 are periodic shoppers.','Online is the preferred channel at 43.5%, but brand outlets and local stores together are still significant.','Variety beats everything else: more variety (67.4%), convenience (60.9%) and better prices (58.7%) were the top reasons for choosing a channel.','Quality beats price at the final decision: quality 32.6%, price 28.3%, fashion trends 19.6%, brand 13% and convenience 6.5%.','67.4% said they had moved from offline to online shopping over the last two years.','63% said online discounts influence their decision, and with “sometimes” added, more than 4 in 5 are influenced by discounts.','87% were satisfied or very satisfied with their preferred channel.']},
+ {h:'What it means for brands',p:['Price gets attention, but quality closes the sale. Brands should lead with assortment and seasonal drops to catch periodic shoppers, and keep physical retail for discovery, trial and brand presence, because the shift to online is strong but not complete.']},
+ {h:'Team and what I learned',p:['Team project, Channel Management. I learned to be honest about what a small, skewed sample can and can’t tell you, and to frame findings for that audience rather than for everyone.']}
+ ]},
+'Colgate consumer study':{
+ glance:[['7','dentists interviewed'],['12','consumers interviewed'],['3','target segments in order'],['2','new product ideas']],
+ sec:[
+ {h:'The question',p:['Most people know they should brush twice a day. Why don’t they, and can a product change that? This was our Consumer Behaviour experiential learning project, done as a team of four.']},
+ {h:'Primary research',p:['We interviewed 7 dentists and 12 consumers, including parents, children and teenagers, and ran a survey.'],li:['Dentists said people rarely visit unless there is a major issue like severe gum bleeding or toothache, and even when convinced, they don’t follow through consistently.','Saliva is the mouth’s natural defence against bacteria, and less saliva is produced at night, so a whole night without brushing gives bacteria time to damage teeth.','Common myths: brushing twice wears away enamel or weakens teeth.','Consumers said things like “I haven’t brushed at night since childhood and haven’t faced any problem”, “my parents don’t brush and never asked us to”, “too comfortable in bed” and “too tired by the end of the day”.']},
+ {h:'Secondary research',p:['Periodontal surgery can cost ₹6,000–8,000 and medication ₹500–1,500. People with poor oral health are 4.5× more prone to chronic kidney disease, and extreme cases carry a 24% higher cancer risk. 95% of Indian adults who brush once a day face oral health problems, and 66% of children face cavity risk.','Key insight: habits are easiest to build in childhood, but children learn by watching their parents, so parents must be part of the message.']},
+ {h:'Segmentation, targeting and positioning',p:['We segmented by awareness and attitude into four groups: Uninformed (aware of hygiene but not the benefit of brushing twice, willing if convinced), Hygiene-conscious (the 11% of households who already brush twice, mostly SEC A and B), Slackers (aware but lazy) and Ignorants (unaware and hard to convince).','Over five years we would target, in order: Uninformed first (easiest to convert), then Slackers (with an external trigger like a new product), and Ignorants last. Positioning: for uninformed and slacker kids and their parents, Colgate is the first responsible brand building the nation’s habit of brushing twice a day. We used the Theory of Reasoned Action to find where the intention-action gap can be bridged.']},
+ {h:'Buying process, influencers and benchmarking',p:['We mapped the buying journey from need recognition to post-purchase behaviour, the influencers (family, friends, dentists, media, retail and personal experience), and what satisfies or frustrates users. We benchmarked Colgate against Sensodyne, Closeup and Pepsodent on satisfaction and dissatisfaction triggers.']},
+ {h:'Our recommendations',li:['A night-glowing toothpaste for kids, with the campaign “The glow at night, helps you fight”: TV showing an excited kid brushing at night, Instagram, Facebook and YouTube ads, eye-level placement for children in modern trade, and mom influencers. Trial packs of 50 g at ₹60–70 and monthly packs of 100–140 g at ₹120–150.','A 2-in-1 combo pack for families who brush together, with separate day and night paste, under the campaign “Aapke smile ki suraksha ab aapke haatho me”. Influencer dentists and family pages, SEO for quick commerce, and a 200 g × 2 pack priced on the product bundled.'],after:'We also flagged the bottlenecks honestly: night brushing is not yet a common norm, customer acquisition cost will be high at first, and product development will take time.'},
+ {h:'Team and what I learned',p:['Team project with Anamika Chauhan, Nancy and Sarthak Kindra. The lesson: knowing something is good for you rarely changes behaviour. A habit needs a trigger, and for kids, a bit of fun.']}
+ ]},
+'D-Mart in-store study':{
+ glance:[['Shelf','placement and visibility'],['Price','how value is signalled'],['Layout','how the store steers you']],
+ sec:[
+ {h:'The question',p:['How does a value retailer like D-Mart use its shelves, branding, pricing and store layout to steer what shoppers notice and choose?']},
+ {h:'What I did',li:['Visited a D-Mart store and observed product placement and shelf structure.','Studied how brands are displayed, how prices are shown and how the store is laid out.','Looked at how these choices influence shopper behaviour inside the store.']},
+ {h:'What I took away',p:['A clear picture of how shelf position and store layout quietly guide what people pick up. Much of the buying decision happens in the aisle, not before the shopper walks in, which is why placement, visibility and price display matter as much as the product itself.']},
+ {h:'Type of work',p:['Field study based on in-store observation.']}
+ ]},
+'NEXUS Nano Guardian':{
+ glance:[['n=80','survey respondents'],['75%','skipped a visit while unwell'],['₹49,999','individual annual plan'],['2','decks: marketing and digital']],
+ sec:[
+ {h:'The idea',p:['Healthcare today is mostly reactive: people see a doctor after symptoms appear. NEXUS Nano Guardian is a product concept that combines tiny nanobots in the bloodstream, a wearable, a mobile app and AI analysis to monitor biomarkers continuously and flag risk before symptoms show up. It does not diagnose; it alerts doctors to abnormal patterns so patients can get confirmatory tests early. Tagline: “Detect Tomorrow. Protect Today.”']},
+ {h:'Validating the need',p:['We ran a survey of 80 people and reviewed WHO reports.'],li:['About 50% rarely or never go for routine check-ups.','75% had cancelled or skipped a visit despite feeling unwell.','Top worries: cancer, heart disease and mental health.','Barriers: cost, lack of time and low health awareness.','WHO material showed late detection is a major challenge and early diagnosis raises survival and lowers treatment cost.']},
+ {h:'Consumer behaviour and STP',p:['We mapped the journey from need recognition to information search (doctors, the website, reviews, health blogs) to the purchase decision, which is strongly shaped by doctor recommendations, family and insurance. Buying is influenced by cultural (preventive lifestyles), social (trust in doctors and family), personal (age, income, family history) and psychological (peace of mind) factors.','Target: urban adults 30+ and senior citizens with high or upper-middle income, health-conscious and tech-forward, especially those with a family history or high risk of cancer, diabetes, heart or kidney disease, plus hospitals, preventive-care centres and corporate wellness programmes.']},
+ {h:'The marketing mix',li:['Product: nanobots, a wearable that relays data, an app for reports, alerts and telemedicine, and an AI platform that flags abnormal patterns. USP: predict disease before symptoms appear.','Price (marketing deck): ₹49,999 a year for an individual plan with 3 administrations, ₹24,999 for a single administration, ₹1,29,999 a year for a family of up to 4, ₹59,999 for a family single administration, and an app at ₹199 or ₹399 a month. Hospitals earn a commission and insurers can bundle it.','Place: hospitals, multi-specialty clinics, diagnostic and preventive-care centres, with trained professionals administering on site. Booking and reports through the app, plus corporate wellness partnerships.','Promotion: SEO, social media and the website; doctor recommendations and patient stories; TV, newspapers and medical conferences; health and fitness influencers.','People, process and physical evidence completed the 7Ps.']},
+ {h:'The digital marketing version',p:['We later built a second deck for Digital Marketing (AI in Physical Health). It framed the product as a shift from reactive to predictive healthcare, explained the system flow step by step, from a single blood sample to early warnings for doctors and patients, and used a simpler premium pricing: ₹25,000 a year individual, ₹80,000 a year family, custom pricing for corporate wellness, partnered pricing for government and insurance, and a free first AI health assessment at launch. Promotion ran on Instagram, YouTube, LinkedIn and email, led by the #KnowBeforeYouFeel campaign: an interactive “Future Health Twin” where users enter age, habits and biomarkers, and AI projects their 5- and 10-year health trajectories and the effect of monitoring. Use the tabs above the slides to switch between the two decks.']},
+ {h:'Team and what I learned',p:['Team of 5 in Essentials of Marketing Management (Dr. Rajesh Vaidya), submitted 31 July 2026, with Prakathes Balaji G K, Midhun Manoj, Sagar Bele and Badi Akshaya. For a product people can’t yet imagine, trust comes before features, which is why doctors and hospitals sit at the centre of the channel plan.']}
+ ]},
+'WARENEX AI':{
+ glance:[['120 → 250','picks per hour (pilot target)'],['<2 km','walking a shift, from 8–10 km'],['100','robots in the pilot'],['12 weeks','to go-live']],
+ sec:[
+ {h:'The pitch',p:['For Sales Management, our team built a strategic B2B sales proposal from a fictional company, WARENEX AI, to Flipkart. Our framing: Flipkart doesn’t need more automation. It needs flexible capacity: a way to handle demand spikes without permanently adding labour or rebuilding the warehouse.']},
+ {h:'Three bottlenecks',li:['Movement: workers spend a lot of time walking between storage and pick points, which lowers picks per hour and raises labour cost per order.','Variability: big swings in demand force permanent capacity for peaks, so capital sits idle the rest of the time.','Complexity: thousands of SKUs with different handling and speed increase search time, congestion and picking errors.']},
+ {h:'The solution: a system, not just a robot',p:['WARENEX moves the warehouse from picker-to-goods to goods-to-person. It has four parts:'],li:['MOVE: autonomous mobile robots carry racks and totes, modular and deployable zone by zone.','PICK: AI-assisted picking with local checks to raise accuracy and reduce mental load.','CONTROL: fleet management, traffic orchestration, dynamic tasking and real-time failover.','INSIGHT: operational analytics, anomaly detection and continuous improvement.'],after:'Integration principle: we don’t replace Flipkart’s warehouse management system. We connect through an API layer and orchestrate robots, picking stations and the control tower.'},
+ {h:'Why now',p:['Indian e-commerce growth and faster quick-commerce expectations raise peak volatility, higher labour cost and retention pressure during peaks push productivity to come from better use of assets, and SKU growth demands dynamic tasking. Rapid scaling needs modular robotics that can be added without rebuilds.']},
+ {h:'The business case: throughput, not robots',p:['We sold the outcome, not the hardware. Illustrative pilot targets: picking throughput from 120 to 250 lines an hour, worker walking from 8–10 km to under 2 km a shift, picking accuracy from 98.8% to above 99.5%, and capacity during peaks that can be added with robots rather than people. We labelled these clearly as proposal assumptions, to be validated in a site diagnostic.']},
+ {h:'12-week roadmap',li:['Weeks 1–2: site diagnostic, process mapping, SKU and order-flow analysis.','Weeks 3–4: system integration with the WMS and APIs.','Weeks 5–6: digital simulation of robot routes and safety.','Weeks 7–8: robot deployment of AMRs and stations.','Weeks 9–10: training and a parallel run.','Weeks 11–12: go-live and KPI validation.'],after:'Pilot scale: 100 robots and 10 stations.'},
+ {h:'Team and what I learned',p:['Team project with Nancy, Anamika Chauhan and Sarthak Kindra. In B2B sales, the buyer isn’t buying a robot, they’re buying a number on their own dashboard. Leading with throughput and a low-risk pilot made the pitch much stronger.']}
+ ]},
+'LOOP':{
+ glance:[['3','tiers: Free, $6, $10–14'],['1 : 4+','target CAC to CLV'],['120%','net revenue retention target'],['k ≥ 5','anonymity floor']],
+ sec:[
+ {h:'The opportunity',p:['Companies are spending more than ever on employee mental health, yet engagement isn’t improving. Corporate mental-health budgets reached about $8.2 billion in 2025, and disengagement costs an estimated $438 billion a year in productivity. The problem isn’t awareness: today’s tools wait for employees to report problems themselves, and few managers are trained to spot early signs. “Quiet cracking”, a slow and hidden erosion, became a major workplace story of 2025.']},
+ {h:'The idea',p:['LOOP is a signal engine, not another wellness app. It sits on top of tools employees already use, like calendars, Slack, Teams and Outlook, and reads workload patterns (never message content) to predict team-level burnout risk before it shows up in attrition data.'],li:['Passive signals: meeting overload, after-hours activity, slower response times and collaboration isolation.','AI signal engine: patterns are aggregated at team level, with at least 5 people per group, into a weekly Team Pulse Score.','Action layer: a Manager Copilot with nudges and conversation prompts, and an anonymised HR dashboard. Insight becomes a conversation, never a diagnosis.'],after:'Privacy by design is the brand pillar: no individual is ever profiled, ranked or flagged. That is what lets HR and Legal approve it where a “monitoring” tool would be rejected.'},
+ {h:'STP',p:['Segment by buyer maturity: hybrid-first organisations with high attrition costs already working in Slack, Teams and Workday. Beachhead: mid-size tech and professional-services firms with 500–5,000 employees in the US and India. Positioning: “the predictive layer for people risk”, a retention tool that sits beside the HR system, not a therapy app. The buyer persona was a VP People who pays for a meditation app few employees open and only learns about burnout at the exit interview.']},
+ {h:'The 4Ps',li:['Product: three layers. Signal Engine (data), Manager Copilot (action) and HR Command Center (strategy), with integrations for Slack, Teams, Google Workspace and Workday.','Price: Starter free for up to 50 employees, Growth at $6 per employee per month, Enterprise at $10–14. A 2,000-employee client pays about $240K a year, and one prevented regretted exit can cover the whole contract, so price is framed against attrition cost.','Place: three doors. Product-led growth through the Slack and Teams marketplaces, enterprise sales to CHROs backed by account-based marketing, and partners such as HR platforms and insurance brokers.','Promotion: own the data. An annual “State of Quiet Cracking Index” becomes the industry benchmark, feeding a funnel from awareness to advocacy.']},
+ {h:'The signature campaign: The Crack Meter',li:['Act I, the billboard: digital billboards outside tech parks like Bengaluru’s Outer Ring Road and Gurugram’s Cyber City show a live, anonymised city “Crack Index”, refreshed weekly like an AQI reading.','Act II, the CEO challenge: CEOs of client companies post their organisation’s Team Pulse Score on LinkedIn, making transparency about burnout a sign of good leadership.','Act III, the payoff: everything drives to a free 60-second “What’s your org’s Pulse Score?” tool, which feeds sign-ups to the free tier.']},
+ {h:'Competition, impact and roadmap',p:['Calm and Headspace are reactive and individual; EAPs and therapy platforms are reactive treatment. LOOP takes the empty quadrant: predictive and organisation-wide. Targets: CAC to CLV of 1:4+, 120% net revenue retention and a 2-point drop in voluntary attrition in pilot teams. Roadmap: H1 the mental-fitness signal engine, H2 physical-health signals from wearables and desk sensors, H3 licensing anonymised benchmark data to insurers and analysts.']},
+ {h:'What I learned',p:['The real product was trust. In a category that touches employee wellbeing, privacy isn’t a footnote, it is the reason the buyer can say yes.']}
+ ]},
+'Dinshaw’s Dairy Foods industry visit':{
+ glance:[['1 Oct 2026','visit to Butibori MIDC'],['Since 1932','brand heritage'],['4','steps in the value chain'],['3','practical suggestions']],
+ sec:[
+ {h:'About the visit',p:['As part of our MBA first year, we visited Dinshaw’s Dairy Foods Pvt. Ltd. at Butibori MIDC, Nagpur, on 1 October 2026, with faculty guidance from Dr. Himanshu M. Shukla. I wrote this individual report to connect what we saw with classroom concepts like STP, the marketing mix, product management, consumer behaviour and distribution.','Dairy and ice cream are useful to study because the product is sensitive to hygiene, temperature and shelf life. Quality, packaging, storage, distribution and retail execution all shape the customer’s experience, not just advertising.']},
+ {h:'Industry and company snapshot',p:['Dairy is an everyday category with strict operating requirements, from procurement and quality checks through processing, packaging, cold storage, transport and retail. FSSAI guidance stresses hygiene, good manufacturing, traceability and control of risks across this chain. Dinshaw’s operates in ice cream, dairy, bakery and namkeen, states its heritage since 1932 and describes its facilities as FSSAI-certified and technology-enabled.']},
+ {h:'What I observed',p:['The public product range is wide: kulfis, bars, cones, lollies, premium tubs, no-sugar products, Chottus, kids’ products, novelties, Maha Sundaes, family packs and ice-cream cakes, with flavours like Blueberry Cheesecake, Sicily Lemon, Chili Guava, Tender Coconut and Chocolate Ganache. At the plant, a large industrial building and a clearly marked unloading dock showed organised material movement and a structured manufacturing and distribution setup. Confidential production data was not available, so the report keeps a clear line between what was seen and what was interpreted.']},
+ {h:'How the value chain works',li:['Inputs and quality check: milk, ingredients and packaging materials are received and checked.','Processing and formulation: inputs are processed to the required recipe and specification.','Packaging and cold storage: the product is filled, packed and kept at the right temperature.','Distribution to market: finished products move through distribution and retail so customers can find them in the right place and condition.'],after:'For ice cream, distribution is really about getting the right SKU, in the right quantity, in the right condition, to the right outlet.'},
+ {h:'Marketing perspective',li:['STP: a multi-segment portfolio. Family packs for shared consumption, kids’ products for children and parents, premium tubs for indulgence, no-sugar for a specific preference, and bars, cones and lollies for impulse buys.','Product and brand: a broad range reduces dependence on one format but needs disciplined SKU tracking. Packaging does several jobs at once: it identifies the product, shows the flavour, protects it and attracts attention in the freezer.','Price: no exact prices were observed, but pack sizes allow entry-level, sharing and premium price points.','Place: freezer visibility, stock replenishment and product condition directly affect the purchase decision.','Promotion: themes like family moments, children’s treats, celebrations and summer indulgence, supported by the website’s feedback and enquiry channels.']},
+ {h:'My three suggestions',li:['Organise communication around consumption occasions (family evenings, celebrations, children’s treats, summer moments, premium desserts) instead of presenting products only as separate SKUs.','Use SKU-level availability data more actively: a dashboard of sales velocity, stock-outs, seasonal demand and outlet type to guide replenishment.','Build one clear story around heritage plus innovation: connect “since 1932” with contemporary flavours, formats and digital communication.']},
+ {h:'What I learned',p:['Marketing in a dairy business isn’t limited to promotion. The brand promise reaches the customer only when quality, cold-chain handling, distribution and communication all work together. The visit made the link between operations and marketing much clearer to me.']}
+ ]},
+'Rajasthan Royals pressure ranking':{
+ glance:[['765','matches analysed'],['5','pressure situations defined'],['72.5','top batter index (Pooran)'],['70.7','top bowler index (Noor Ahmad)']],
+ sec:[
+ {h:'The question',p:['Rajasthan Royals’ SupeRR Selector, Season 2, Round 1, asked who holds up under pressure, and whether the answer changes if you follow the next six balls rather than just the one ball. The report is titled “When the game tightens”. It uses only RR’s supplied case pack: 765 matches (350 IPL and 415 T20 internationals, 2022–26).']},
+ {h:'Defining pressure before the ball',p:['A wicket, boundary or final result never decides whether a ball counts as pressure. The rules are fixed before the ball is bowled, applied in order so no delivery gets two labels:'],li:['Close finish: a chase with 24 legal balls or fewer left and a 20–80% estimated win chance.','Steep chase: 36 balls or fewer left, at least 10 runs an over needed, and a 20–65% win chance.','Collapse recovery: more than 36 balls left and at least two wickets in the last 12 balls.','Fragile chase: 19–72 balls left, at most six wickets left and a 40–90% win chance.','Set the target: the last 30 balls of the first innings, within 12 runs of the venue’s scoring reference.'],after:'Two views are combined: the live-ball view tags each delivery afresh, and a fixed six-ball window starts on the first flagged ball and keeps the entry label for six legal balls.'},
+ {h:'How a player earns a rank',li:['Measure execution: batting credit is runs off the bat, minus six for a dismissal credited to the bowler; bowling credit is eight per credited wicket minus runs charged to the bowler.','Compare with peers: subtract expected credit for a similar delivery (format, innings, phase, delivery type, pressure rule, era and role).','Compare with the player’s usual self: uplift is the pressure edge minus the player’s normal edge on ordinary balls.','Reward reliability: within each rule, 70% peer edge plus 30% uplift, minus 1.28 standard errors, so one big spell can’t carry a ranking.','Combine the views: an average of within-rule percentiles across both views, with minimum evidence of 60 legal balls, ten matches and two years overall.']},
+ {h:'The rankings',p:['Top batters: Nicholas Pooran (72.5), Heinrich Klaasen, Tim David, Andre Russell, David Miller, Shreyas Iyer, KL Rahul, Mohammad Rizwan, Rovman Powell and Tilak Varma. Top bowlers: Noor Ahmad (70.7), Josh Hazlewood, Rashid Khan, Jasprit Bumrah, Sikandar Raza, Sunil Narine, Matheesha Pathirana, Axar Patel, Mohammed Shami and Wanindu Hasaranga.','An index of 72.5 is a ranking score out of 100, not a 72.5% chance of delivering under pressure.']},
+ {h:'Did it hold up in 2026?',p:['To test the method, players were picked using only 2022–25 data and scored on the unseen 2026 matches. Bowling gave the clearer signal: the combined picks beat other eligible bowlers by 53.1 run-equivalent credits per 100 balls (90% interval +21.5 to +85.7). Batting was inconclusive: the interval crossed zero and only seven of the ten picks had enough 2026 exposure. The final list kept 9 of 10 batters and 7 of 10 bowlers from the live-ball Top 10.']},
+ {h:'Audit notes',p:['The report documents how to reproduce every step: data scope, the pre-ball win-probability models, first-innings projections, peer benchmarks and ranking mechanics. It also says what it does not claim: an opener may have fewer tagged balls, the two views overlap, and the results describe the supplied sample, not career greatness or future certainty. No squad-balance, auction or outside-form filters were used.']},
+ {h:'What I learned',p:['Most of the work in analytics is in the definitions. Deciding what counts as pressure before looking at the outcome, and penalising thin evidence, mattered more than any fancy model.']}
+ ]}
+};
+const POSTLONG=[
+ {img:['posts/coke-1.jpg'],sec:[
+  {h:'The spark',p:['A conversation with my friend Shobhit Tandon got me thinking. He had decided to quit Diet Coke, not because of sugar or calories, but because he wanted to cut down on caffeine. For him, the simplest answer was to stop drinking it altogether.','Then Coca-Cola introduced Coca-Cola Zero Zero in India: zero sugar, zero caffeine, zero calories.']},
+  {h:'The consumer behaviour behind it',p:['A customer enjoys a brand, but their lifestyle or preferences change, and the product no longer fits. Does that automatically mean the brand has lost them? Not necessarily.']},
+  {h:'Three marketing lessons',li:['Customer retention through product innovation: sometimes keeping a customer means adapting the product rather than spending more to win someone new.','Smarter market segmentation: someone avoiding caffeine isn’t someone who dislikes cola. Their needs have simply changed.','Expanding consumption occasions: a caffeine-free option makes cola relevant to people who would otherwise avoid it, including those looking for an evening drink.']},
+  {h:'The takeaway',p:['The competition isn’t always another brand. Sometimes it is a customer’s changing lifestyle, and brands that notice those changes get a chance to stay relevant. The question I left readers with: when customers start moving away, should your first response be to find new customers, or to understand what changed about the ones you have?']}]},
+ {img:['posts/bmw-1.jpg','posts/bmw-2.jpg','posts/bmw-3.jpg','posts/bmw-4.jpg','posts/bmw-5.jpg'],sec:[
+  {h:'The question',p:['Would You Buy It? is my series of short retail concepts. No. 02 asks: if you already know the BMW 7 Series, what would make you clear your calendar for an ALPINA? BMW says the first ALPINA model draws on the 7 Series, and Reuters reported plans for an India rollout on 17 November 2026. This is an independent proposal for when a production ALPINA is available, not a BMW offer.']},
+  {h:'01 · The reason to book',p:['One road, two different answers. Give someone who already knows the 7 Series a reason to come in: experience both cars on the same route, from the same seat.']},
+  {h:'02 · Getting the right people there',p:['Start with adviser-led invitations to 7 Series owners and people already considering one who have asked about a more distinctive car. Sample invitation: “You know the 7 Series. Now take the same road in ALPINA. Two cars, one route. Drive both or ride in both. Bring someone whose opinion you trust.” That last line matters: in a J.D. Power India luxury study (2018), 61% of 250 luxury-car owners named friends and family as their main source of information when choosing a brand or model.']},
+  {h:'03 · The visit starts at pickup',li:['Book: choose a slot and bring whoever helps you decide.','Ride: opt into an ALPINA pickup at home or work, so roads you already know become part of the preview.','Compare: at the dealer, drive both or ride in both on the same short route.','Return: the ride back is arranged when you book.']},
+  {h:'04 · What the dealer would test',p:['One dealer, with comparable prospects randomly assigned before outreach, consistent adviser follow-up and the car order alternated in B and C:'],li:['A: the usual invitation, a private ALPINA preview.','B: the comparison invitation, ALPINA and 7 Series on the same route.','C: comparison plus an optional round-trip pickup.'],after:'B vs A shows whether the comparison earns bookings; C vs B shows whether pickup improves attendance. The primary outcome is the share of invitees who complete a private configuration appointment within 14 days. I’d also log total customer time and demo-car hours, and track bookings per invitee, not just per attendee. This is a proposed test, and no results are claimed.'}]},
+ {img:['posts/mumbaipav-1.jpg','posts/mumbaipav-2.jpg','posts/mumbaipav-3.jpg','posts/mumbaipav-4.jpg','posts/mumbaipav-5.jpg'],sec:[
+  {h:'The spark',p:['I came across an unusual hiring post by Mumbai Pav Co.’s founder, Harsh Baranwal: “Someone who can stand on a street corner for 4 hours, count strangers, and not look suspicious.” The brand is aiming to grow from 10 stores to 100.','It got me thinking: what if we stopped counting people walking past a location and started finding people with a reason to walk in? A busy street isn’t automatically a high-potential market. A location surrounded by colleges, offices and homes can offer something more valuable: recurring consumption occasions.']},
+  {h:'The 7-Day Demand Discovery Sprint',li:['Days 1–2, find the customer: map colleges, offices, residential clusters, transit points and competitors, and identify who lives, works and spends time in the catchment.','Day 3, understand consumption occasions: observe breakfast, lunch, evening and late-night behaviour. When are people most likely to buy a quick snack?','Day 4, study the competition: nearby alternatives, pricing, queues, bestsellers, customer profiles and peak hours. Competition can signal demand and also reveal unmet needs.','Days 5–6, test demand: run a small sampling activation or pop-up, subject to permissions, and measure people approached and trials, trial-to-purchase conversion, feedback, purchase intent and price acceptance.','Day 7, build a location scorecard: rate each shortlisted market on six factors, including relevant customer density, consumption frequency, competitive intensity and trial conversion.']},
+  {h:'Why it matters',p:['Opening a store is expensive and hard to undo. A one-week sprint like this finds demand before committing to a location, so expansion is driven by evidence rather than footfall alone. This is a proposed method shared as a point of view, not work done for the brand.']}]},
+ {img:['posts/macbook-1.jpg','posts/macbook-2.jpg'],sec:[
+  {h:'The ad',p:['I came across a MacBook Neo ad from Unicorn, an Apple premium reseller: “Value-packed for college”, an effective price of ₹21,300 including the student and teacher discount, with bank cashback and exchange bonuses. Is it just a product promotion, or is there a deeper strategy at play?']},
+  {h:'Decoding it',li:['Price psychology: the ₹21,300 effective price is the first thing you notice. That is price framing, presenting an offer so the product feels more accessible. The actual price depends on offer conditions.','STP: “Value-packed for college” clearly targets students and teachers, connecting an aspirational product with a price-conscious audience.','AIDA: attention from the price, interest in the MacBook Neo, desire from discounts, cashback and exchange benefits, and action through a big “Call now” button.','Brand equity: Apple doesn’t need to tell its story here. Its associations with premium design, aspiration and quality already shape perception.','Integrated marketing communications: student discounts, bank cashback, exchange benefits and service messaging all come together in one piece.','Game theory: Apple, Unicorn, the banks and the students each have different incentives, and the offer lines them up so everyone gets something.']},
+  {h:'The bigger lesson',p:['Marketing isn’t just about selling a product. It is about understanding the audience, shaping perceived value, using brand equity and aligning incentives. I love applying classroom concepts to everyday business decisions like this one.']}]},
+ {img:['posts/ai-1.jpg'],sec:[
+  {h:'The question',p:['Imagine asking AI to write a two-line WhatsApp reply, make a decision you could have made yourself, or generate 20 ideas before you’ve tried to think of one. Convenient? Absolutely. But what is the cost of making everything effortless?']},
+  {h:'Two costs we rarely discuss',li:['The environmental cost: AI runs on physical infrastructure: data centres, electricity, cooling and water. One prompt has a small footprint, but billions of interactions raise a much bigger sustainability question.','The human cost: thinking, questioning, experimenting and making mistakes are how we build creativity and critical reasoning. If AI becomes our first response to every small problem, are we losing chances to use those abilities?']},
+  {h:'Through a marketing lens',li:['The societal marketing concept: should businesses focus only on immediate consumer satisfaction, or also on society’s long-term wellbeing?','The triple bottom line: people (are we enhancing human capabilities?), planet (are we using resources responsibly?) and profit (are we creating sustainable long-term value?).']},
+  {h:'My take',p:['The next competitive advantage in AI may not be greater adoption, but more responsible and meaningful adoption. AI companies could look beyond engagement metrics, and users could look beyond instant gratification. The habit I suggested for all of us: think first, prompt second, verify always.']}]},
+ {img:['posts/comet-1.jpg','posts/comet-2.jpg','posts/comet-3.jpg','posts/comet-4.jpg'],sec:[
+  {h:'The product',p:['Would You Buy It? Vol. 01 looks at Comet’s Aeres Ajrakh Red sneaker, listed at ₹5,899. What the photo doesn’t tell you: the upper uses Ajrakh fabric from Kutch, Gujarat, hand-block printed and naturally dyed, and the print takes 21 days to make. (The 21 days refer to the print, not to making the whole sneaker.) My question: would you notice the craft before the price?']},
+  {h:'The creative test',p:['Same shoe, two first impressions:'],li:['A, design first: “A court classic in Ajrakh Red.”','B, craft first: “21 days to make the Ajrakh print.”'],after:'Same photo, price, audience and landing page. Only the headline changes.'},
+  {h:'What I would measure',p:['Clicks are easy; do carts follow? On an in-stock drop, I’d judge both headlines by add-to-carts per 1,000 impressions. If the craft headline brings more carts, put the craft story in the first line. If it only brings more clicks, the attention didn’t carry through to purchase.']},
+  {h:'Why this matters',p:['Craft is a strong story, but a scroll lasts a second. Testing which hook earns real buying intent, not just curiosity, is how a brand decides what to say first. This is a concept only, using Comet’s product photography.']}]},
+ null
+];
+let filter='all';
+$('#chips').innerHTML=[['all','All']].concat(Object.entries(cats)).map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+function renderCards(){
+  $('#cards').innerHTML=projects.map((p,i)=>{if(filter!=='all'&&p.k!==filter)return '';const dk=deckOf[p.name];
+  const head=dk?`<div class="cover"><img src="${dk.t}" alt="" loading="lazy"><span class="brand">${p.brand}</span><span class="cnt">${dk.f.length} ${dk.f.length>1?'slides':'page'}</span></div>`:`<div class="top${p.lt?' lt':''}" style="background:${p.col}"><span class="brand">${p.brand}</span><strong>${p.big}</strong></div>`;
+  const stat=dk?`<div class="stat"><strong>${p.big}</strong><span>${p.sub}</span></div>`:'';
+  return `<button class="card${i===0&&filter==='all'?' wide':''}" type="button" data-i="${i}">${head}<div class="body"><span class="cat">${cats[p.k]}</span><h3>${p.name}</h3>${stat}<p>${p.short}</p><span class="more">${dk?'Open the case study and deck →':'Read the case study →'}</span></div></button>`}).join('');
+  tiltBind();
+}
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.k;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCards();});
+renderCards();
+const dlg=$('#dlg');
+function longHTML(L){return `${L.glance?`<div class="glance">${L.glance.map(g=>`<div><strong>${g[0]}</strong><span>${g[1]}</span></div>`).join('')}</div>`:''}${L.sec.map(x=>`<section class="ls"><h4>${x.h}</h4>${(x.p||[]).map(t=>`<p>${t}</p>`).join('')}${x.li?`<ul>${x.li.map(t=>`<li>${t}</li>`).join('')}</ul>`:''}${x.after?`<p>${x.after}</p>`:''}</section>`).join('')}`}
+function shortHTML(p){return `<h4>The brief</h4><p style="margin:0">${p.brief}</p><h4>What I did</h4><ul>${p.did.map(x=>`<li>${x}</li>`).join('')}</ul><h4>What came out of it</h4><ul>${p.out.map(x=>`<li>${x}</li>`).join('')}</ul>`}
+function showDlg(brand,title,sub,dk,label,body,note){
+  $('#dcontent').innerHTML=`<div class="dtop"><button class="close" type="button" aria-label="Close">×</button><span class="brand">${brand}</span><h3 id="dtitle">${title}</h3><p>${sub}</p></div><div class="dbody">${deckHTML(dk)}${body}${note?`<p class="note">${note}</p>`:''}</div>`;
+  dlg.showModal();dlg.scrollTop=0;bindDeck(dk,label);}
+function openProject(i){const p=projects[i],L=LONG[p.name];showDlg(p.brand,p.name,`${p.big} · ${p.sub}`,deckOf[p.name],p.name,L?longHTML(L):shortHTML(p),p.team)}
+function openPost(i){const x=posts[i],L=POSTLONG[i];if(!L)return;showDlg(postBrand[i],x.t,`LinkedIn · ${x.ser} · ${x.when}`,{f:L.img},postBrand[i],longHTML(L),x.m)}
+function deckHTML(dk){if(!dk)return '';const tabs=dk.tabs?`<div class="dtabs" role="tablist" aria-label="Choose a deck">${dk.tabs.map((t,j)=>`<button type="button" role="tab" aria-selected="${j===0}" data-t="${j}">${t[0]} · ${t[1].length} slides</button>`).join('')}</div>`:'';
+  return `${tabs}<div class="deck"><div class="dtrack" id="dtrack"></div><button class="dnav dp" type="button" aria-label="Previous slide">‹</button><button class="dnav dn" type="button" aria-label="Next slide">›</button><div class="dmeta"><span id="dcount"></span><button type="button" class="dfull" id="dfull">View full screen</button></div></div>`}
+let curDeck=null,curIdx=0;
+function pinStart(tr,top){let user=false;const stop=()=>{user=true};['pointerdown','wheel','touchstart','keydown'].forEach(ev=>{tr.addEventListener(ev,stop,{once:true,passive:true});dlg.addEventListener(ev,stop,{once:true,passive:true})});
+  const pin=()=>{if(user)return;tr.style.scrollSnapType='none';tr.scrollLeft=0;if(top)dlg.scrollTop=0;requestAnimationFrame(()=>{tr.style.scrollSnapType=''})};
+  pin();requestAnimationFrame(pin);[60,200,500,900,1500].forEach(t=>setTimeout(pin,t));tr.querySelectorAll('img').forEach(im=>im.addEventListener('load',pin,{once:true}))}
+function fillTrack(f,label,top){curDeck={f};curIdx=0;const tr=$('#dtrack');tr.innerHTML=f.map((x,j)=>`<figure><img src="${x}" alt="${f.length>1?`Slide ${j+1} of ${f.length}, `:''}${label}" loading="${j<2?'eager':'lazy'}" data-j="${j}"></figure>`).join('');tr.classList.toggle('tall',f[0].startsWith('posts/'));tr.style.scrollBehavior='auto';tr.scrollLeft=0;pinStart(tr,top);$('#dcount').textContent=f.length>1?`1 / ${f.length}`:'';const d=f.length>1?'':'none';$('#dcontent .dp').style.display=d;$('#dcontent .dn').style.display=d}
+function bindDeck(dk,label){curDeck=null;curIdx=0;if(!dk)return;const tr=$('#dtrack');fillTrack(dk.tabs?dk.tabs[0][1]:dk.f,label,true);
+  const go=k=>{tr.style.scrollBehavior='';tr.scrollTo({left:tr.clientWidth*Math.max(0,Math.min(curDeck.f.length-1,k)),behavior:'smooth'})};
+  tr.addEventListener('scroll',()=>{curIdx=Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth));if(curDeck.f.length>1)$('#dcount').textContent=`${curIdx+1} / ${curDeck.f.length}`},{passive:true});
+  $('#dcontent .dp').onclick=()=>go(curIdx-1);$('#dcontent .dn').onclick=()=>go(curIdx+1);
+  tr.onclick=e=>{const im=e.target.closest('img');if(im)openLb(+im.dataset.j)};$('#dfull').onclick=()=>openLb(curIdx);
+  const tb=[...document.querySelectorAll('#dcontent .dtabs button')];tb.forEach(b=>b.onclick=()=>{tb.forEach(x=>x.setAttribute('aria-selected',x===b));fillTrack(dk.tabs[+b.dataset.t][1],label)});
+  dlg.onkeydown=e=>{if(lb.open)return;if(e.key==='ArrowRight'){e.preventDefault();go(curIdx+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(curIdx-1)}};}
+const lb=$('#lb');let lbI=0;
+function showLb(){const f=curDeck.f;lbI=(lbI+f.length)%f.length;$('#lbimg').src=f[lbI];$('#lbimg').alt=`Slide ${lbI+1} of ${f.length}`;$('#lbCount').textContent=`${lbI+1} / ${f.length}`;$('#lbwrap').classList.remove('zoom');$('#lbwrap').scrollTo(0,0);const many=f.length>1;$('#lbPrev').hidden=!many;$('#lbNext').hidden=!many}
+function openLb(j){if(!curDeck)return;lbI=j;showLb();lb.showModal()}
+$('#lbPrev').onclick=()=>{lbI--;showLb()};$('#lbNext').onclick=()=>{lbI++;showLb()};$('#lbClose').onclick=()=>lb.close();
+$('#lbimg').onclick=()=>$('#lbwrap').classList.toggle('zoom');
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){lbI++;showLb()}if(e.key==='ArrowLeft'){lbI--;showLb()}});
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+$('#cards').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openProject(+c.dataset.i);});
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.close'))dlg.close();});
+
+/* ---------- writing ---------- */
+const posts=[
+ {ser:'Brand management',when:'Dec 2026',t:'What if your customer doesn’t want to leave your brand, just wants you to change?',d:'A friend quit Diet Coke to cut caffeine, not sugar. Coca-Cola Zero Zero shows three lessons: keep customers through product innovation, segment by changed needs, and open new moments like an evening drink.',tags:['Customer retention','Segmentation'],m:'<b>556</b> impressions · <b>12</b> reactions · <b>3</b> comments'},
+ {ser:'Would You Buy It? No. 02',when:'Nov 2026',feat:1,t:'If you already know the BMW 7 Series, what would make you clear your calendar for an ALPINA?',d:'A 5-page retail concept: invite 7 Series owners to drive both cars on the same route, with optional pickup, and test three invitations at one dealer by how many book a configuration appointment within 14 days.',tags:['Automotive','Customer experience','Test design'],m:'Independent concept, not a BMW offer · no results claimed'},
+ {ser:'Growth · QSR',when:'Nov 2026',t:'What if Mumbai Pav Co. could find its next 1,000 customers before opening its next store?',d:'The brand wants to grow from 10 stores to 100. I proposed a 7-Day Demand Discovery Sprint: map the catchment, watch consumption occasions, study competitors, test demand with a pop-up, then score each location on six factors.',tags:['Location strategy','Demand testing'],m:'A proposed method, shared as a point of view'},
+ {ser:'Ad breakdown',when:'Nov 2026',t:'A ₹21,300 MacBook ad: a masterclass in marketing?',d:'Decoded a retailer’s MacBook Neo ad through price framing, STP, AIDA, brand equity, IMC and game theory: Apple, the retailer, banks and students each get something different from one offer.',tags:['Pricing psychology','AIDA','IMC'],m:'<b>185</b> impressions · <b>15</b> reactions · <b>3</b> comments'},
+ {ser:'Responsible AI',when:'Nov 2026',t:'More prompts. More consumption. But are we creating more value?',d:'The environmental and human cost of using AI for everything, seen through the societal marketing concept and the triple bottom line. My rule: think first, prompt second, verify always.',tags:['Societal marketing','Sustainability'],m:'Opinion piece'},
+ {ser:'Would You Buy It? Vol. 01',when:'Nov 2026',feat:1,t:'21 days to make the print. One scroll to miss it.',d:'Comet’s Ajrakh sneaker uses hand-block-printed fabric from Kutch. I designed a headline test, design-first vs craft-first, judged by add-to-carts per 1,000 impressions, not clicks.',tags:['Brand storytelling','A/B testing'],m:'<b>316</b> impressions · <b>15</b> reactions · <b>2</b> comments'},
+ {ser:'Growth strategy',when:'Nov 2026',open:'Unstop Open Doors',t:'10,00,000 new users. 30 days. No paid advertising.',d:'My Unstop Open Doors strategy, shared after I missed the submission deadline: a National Hiring League for students from placement-underserved colleges.',tags:['Growth marketing','Two-sided platforms'],m:'Targets only, not results'}
+];
+const postBrand=['Coca-Cola','BMW ALPINA','Mumbai Pav Co.','Apple','AI and us','Comet','Unstop'];
+const postThumb=['posts/thumb-coke.jpg','posts/thumb-bmw.jpg','posts/thumb-mumbaipav.jpg','posts/thumb-macbook.jpg','posts/thumb-ai.jpg','posts/thumb-comet.jpg','decks/thumb-unstop.jpg'];
+$('#posts').innerHTML=posts.map((x,i)=>`<button class="post${x.feat?' feat':''}" type="button" data-p="${i}"><img class="pimg" src="${postThumb[i]}" alt="" loading="lazy"><span class="bn">${postBrand[i]}</span><div class="ser"><span>${x.ser}</span><span>${x.when}</span></div><h3>${x.t}</h3><p>${x.d}</p><div class="tags">${x.tags.map(g=>`<span>${g}</span>`).join('')}</div><div class="met">${x.m.replace(/<b>(\d+)<\/b>/g,'<b data-n="$1">$1</b>')}</div><span class="pmore">${x.open?'Read the full case study →':'Read the full post →'}</span></button>`).join('');
+$('#posts').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const x=posts[+b.dataset.p];if(x.open){const i=projects.findIndex(p=>p.name===x.open);if(i>=0)openProject(i)}else openPost(+b.dataset.p)});
+
+/* ---------- experience ---------- */
+const jobs=[
+ ['Oct 2026 – now','Live project','Skilled Sapiens','Sales and Marketing Intern',['Manage LinkedIn and Instagram, handling content for brand visibility and engagement','Support sales through lead generation and prospective client outreach','Contribute to market research and marketing initiatives']],
+ ['Jul – Aug 2026','Live project','V Super Drinks','Marketing Intern',['Ran market research using STP to understand the brand’s target market','Compared V Super Drinks with competing brands on positioning','Developed recommendations to support a new product launch']],
+ ['Feb 2021 – Dec 2025','4 years 8 months','Shri Sairam Bahuddeshiya Shikshan Sanstha','Supervisor (Volunteer), NGO',['Led volunteers and field coordinators to plan, run and follow up community welfare projects','Coordinated WASH (water, sanitation and hygiene) projects and Ministry of Tribal Affairs welfare schemes','Coordinated women empowerment training in tailoring, agriculture and drone technology','Helped organise PMKVY skill development batches with training partners and prepared progress reports','Mentored team members to keep execution smooth and accountable']]
+];
+$('#tl').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${j[0]}<small>${j[1]}</small></div><div><h3>${j[2]}</h3><p class="role">${j[3]}</p><ul>${j[4].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('');
+
+/* ---------- skills & education ---------- */
+$('#skills').innerHTML=['Consumer insights','Market research and surveys','Brand positioning (STP)','Competitor analysis','Go-to-market strategy','Pricing strategy','Social media marketing','Campaign ideation','Reels scripting and shooting','Lead generation','Team leadership','Stakeholder coordination','Canva','MS Excel','PowerPoint'].map(s=>`<span>${s}</span>`).join('');
+$('#edu').innerHTML=[['MBA (Marketing), SIBM Nagpur','Pursuing'],['B.Sc. Biotechnology, Savitribai Phule Pune University · 56.9%','2020'],['XII, Maharashtra State Board · 73.23%','2015'],['X, Maharashtra State Board · 84.36%','2013']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+
+/* ---------- live bits ---------- */
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nowList=['Just won PHANTOM, SIBM Nagpur’s marketing challenge','Sales and Marketing Intern at Skilled Sapiens','Waiting on TVS Eurogrip round 2 results','Posting “Would You Buy It?” brand concepts on LinkedIn'];
+let ni=0;
+if(!calm)setInterval(()=>{const el=$('#now');el.classList.add('out');setTimeout(()=>{ni=(ni+1)%nowList.length;el.textContent=nowList[ni];el.classList.remove('out')},350)},3200);
+const count=el=>{const n=+el.dataset.n,t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(n*(1-(1-k)**3)).toLocaleString('en-IN');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const countObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countObs.unobserve(e.target);if(!calm)count(e.target)}}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>countObs.observe(el));
+const prog=$('#prog');
+const onScroll=()=>{prog.style.transform=`scaleX(${Math.min(1,scrollY/Math.max(1,maxS)).toFixed(4)})`};
+
+/* ---------- reviews ---------- */
+/* Real reviews only, added after Siddhant receives them: {n:'Name',r:'Role, Company',s:5,t:'Text'} (n and r may be blank) */
+const reviews=[];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stars=n=>'★'.repeat(n)+'☆'.repeat(5-n);
+if(reviews.length){
+  const avg=(reviews.reduce((a,r)=>a+r.s,0)/reviews.length).toFixed(1);
+  $('#rvShow').innerHTML=`<div class="avg"><strong>${avg}</strong><span>average from ${reviews.length} review${reviews.length>1?'s':''}</span></div><div class="rvlist">${reviews.map(r=>`<figure class="quote"><div class="st" aria-label="${r.s} out of 5">${stars(r.s)}</div><p>“${esc(r.t)}”</p><b>${esc(r.n||'Anonymous')}</b><span>${esc(r.r||'')}</span></figure>`).join('')}</div>`;
+}else{
+  $('#rvShow').innerHTML=`<div class="empty"><span class="hand">your words could go here</span><strong>No reviews yet. Be the first.</strong><p>If we’ve worked together on a project, a case competition, a field team or a brief, a line from you helps more than anything I could write about myself.</p></div>`;
+}
+const rvText=$('#rvText');
+rvText.addEventListener('input',()=>{$('#rvCount').textContent=rvText.value.length+' / 280'});
+$('#rvForm').addEventListener('submit',e=>{e.preventDefault();
+  const r=document.querySelector('input[name=rating]:checked'),t=rvText.value.trim();
+  if(!r||!t){$('#rvErr').textContent=!r?'Please pick a star rating.':'Please write a line or two.';return}
+  $('#rvErr').textContent='';
+  const n=$('#rvName').value.trim(),role=$('#rvRole').value.trim(),pub=$('#rvPublic').checked;
+  $('#rvMsg').textContent=`Review for Siddhant’s portfolio\nRating: ${r.value}/5 ${stars(+r.value)}\n“${t}”\n${n?'— '+n:'— Anonymous'}${role?', '+role:''}\n${pub?'OK to show my name and role.':'Please post without my name and role.'}`;
+  $('#rvForm').classList.add('sent');});
+$('#rvCopy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText($('#rvMsg').textContent);e.target.textContent='Copied'}catch(err){e.target.textContent='Select the text and copy'}setTimeout(()=>e.target.textContent='Copy review',2200)});
+$('#rvAgain').addEventListener('click',()=>{$('#rvForm').reset();$('#rvCount').textContent='0 / 280';$('#rvForm').classList.remove('sent')});
+
+/* ---------- skills strip ---------- */
+const sk=['Brand strategy','Consumer insights','Go-to-market','Market research','Positioning','Neuromarketing','Campaign ideas','Content and Reels','Sales and lead generation'];
+const skRun=sk.map(x=>`<span>${x}</span>`).join('');
+$('#mq2').innerHTML=skRun+skRun.replace(/<span>/g,'<span class="dup" aria-hidden="true">');
+
+/* ---------- recruiter view ---------- */
+const quick=$('#quick');
+['#qvOpen','#qvOpen2'].forEach(id=>$(id).addEventListener('click',()=>quick.showModal()));
+quick.addEventListener('click',e=>{if(e.target===quick||e.target.closest('.close')||e.target.closest('[data-close]'))quick.close();});
+$('#qvCopy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('siddhant.mandaogade2028@sibmnagpur.edu.in');e.target.textContent='Copied'}catch(err){e.target.textContent='siddhant.mandaogade2028@sibmnagpur.edu.in'}setTimeout(()=>e.target.textContent='Copy email',2500)});
+
+/* ---------- motion ---------- */
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// hero letters rise in
+let li=0;document.querySelectorAll('.hero h1 .l1,.hero h1 .l2').forEach(el=>{el.innerHTML=[...el.textContent].map(c=>`<span class="ch" style="--d:${li++}">${c===' '?'&nbsp;':c}</span>`).join('')});
+// gentle parallax on the hero photo
+const pic=document.querySelector('.pic');
+const parallax=()=>{if(still)return;const y=scrollY;if(y<900)pic.style.translate=`0 ${(y*-0.08).toFixed(1)}px`};
+// the flight: a paper plane follows a route down the whole page
+const flight=$('#flight'),route=$('#route'),way=route.querySelector('.way'),plane=$('#plane'),cloudBox=$('#clouds'),boatEl=document.querySelector('.boat');
+let pathLen=0,ticking=false,lastW=0,lastH=0,maxS=1,vh=innerHeight,PX=[],PY=[],landed=false,lastScroll=0,cloudKey='';
+const cloudSVG='<svg viewBox="0 0 200 90" aria-hidden="true"><path fill="url(#cg)" d="M24 80C2 80 2 52 24 50C22 28 50 18 64 32C72 10 112 8 120 32C138 20 166 28 166 48C190 48 194 80 172 80Z"/><path fill="rgba(15,29,51,.06)" d="M24 80C60 86 140 86 172 80C150 76 60 76 24 80Z"/></svg>';
+const cloudObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{rootMargin:'200px 0px'});
+function buildRoute(force){
+  const de=document.documentElement,docH=de.scrollHeight,W=de.clientWidth;vh=innerHeight;maxS=Math.max(1,docH-vh);
+  if(!force&&Math.abs(docH-lastH)<40&&W===lastW&&pathLen){fly();return}lastH=docH;lastW=W;
+  route.setAttribute('viewBox',`0 0 ${W} ${docH}`);
+  const hero=document.querySelector('.hero'),rv=$('#reviews');
+  const br=boatEl.getBoundingClientRect(),bx=br.left+scrollX+br.width*.5,by=br.top+scrollY+br.height*.42;
+  const y0=hero.offsetTop+hero.offsetHeight-(W<700?70:110),y1=by;
+  const m=W<700?.05:.04,L=W*m,R=W*(1-m),step=W<700?560:820,pts=[[W*.07,y0]];
+  let y=y0,side=0;while(y+step<y1-200){y+=step;side^=1;pts.push([side?L:R,y])}
+  const ax=Math.min(W-L,bx+W*(W<700?.32:.22)),ay=y1-(W<700?200:260);if(ay>pts[pts.length-1][1]+120)pts.push([ax,ay]);pts.push([bx,y1]);
+  let d=`M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
+    const cl=v=>Math.max(L*.6,Math.min(W-L*.6,v)),c1=[cl(p1[0]+(p2[0]-p0[0])/6),p1[1]+(p2[1]-p0[1])/6],c2=[cl(p2[0]-(p3[0]-p1[0])/6),p2[1]-(p3[1]-p1[1])/6];
+    d+=` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`}
+  way.setAttribute('d',d);pathLen=way.getTotalLength();
+  // sample the route once, so scrolling never has to measure the path
+  const n=Math.ceil(pathLen/6)+1;PX=new Float32Array(n);PY=new Float32Array(n);let my=-1e9;
+  for(let i=0;i<n;i++){const p=way.getPointAtLength(Math.min(pathLen,i*6));PX[i]=p.x;my=Math.max(my,p.y);PY[i]=my}
+  const g=$('#wg');g.setAttribute('y2',docH);const night=rv.offsetTop+rv.offsetHeight*.35;
+  g.children[1].setAttribute('offset',(night/docH).toFixed(4));g.children[2].setAttribute('offset',Math.min(1,(night+300)/docH).toFixed(4));
+  // clouds along the way, fading out as night falls; only rebuilt when the layout really changes
+  const nC=Math.floor(docH/520),key=W+'|'+nC+'|'+Math.round(night/200);
+  if(key!==cloudKey){cloudKey=key;let html='';
+    for(let k=0;k<nC;k++){const cy=260+k*520+((k*137)%120),left=k%2===0,w=110+((k*53)%150),x=left?-(w*.35)+((k*29)%60):W-w*.65-((k*31)%60);
+      const op=cy>night?0:cy>night-900?.35:.92;if(!op)continue;
+      html+=`<div class="cloud" style="left:${x}px;top:${cy}px;width:${w}px;opacity:${op};--dx:${left?40+(k%3)*20:-(40+(k%3)*20)}px;animation-duration:${18+(k%4)*7}s">${cloudSVG}</div>`}
+    cloudObs.disconnect();cloudBox.innerHTML=html;cloudBox.querySelectorAll('.cloud').forEach(c=>cloudObs.observe(c))}
+  sizeWide();fly();
+}
+function idxAtY(Y){let lo=0,hi=PY.length-1;while(lo<hi){const mid=(lo+hi)>>1;if(PY[mid]<Y)lo=mid+1;else hi=mid}return lo}
+function fly(){ticking=false;const n=PY.length;if(!n)return;const sy=scrollY,k=Math.max(0,Math.min(1,(sy-(maxS-vh*.9))/(vh*.9)));
+  const i=idxAtY(sy+vh*(.55+.45*k*k)),j=Math.min(n-1,i+1),i0=j>i?i:Math.max(0,i-1),a=Math.atan2(PY[j]-PY[i0],PX[j]-PX[i0])*57.2958,l=i*6,land=Math.max(0,Math.min(1,(l-(pathLen-160))/150));
+  plane.style.transform=`translate3d(${PX[i].toFixed(1)}px,${PY[i].toFixed(1)}px,0) rotate(${(a*(1-land)).toFixed(1)}deg) scale(${(1-.55*land).toFixed(3)})`;
+  const nowLanded=land>=.98;if(nowLanded!==landed){landed=nowLanded;plane.style.opacity=landed?0:1;boatEl.classList.toggle('landed',landed)}}
+const frame=()=>{onScroll();parallax();fly()};
+addEventListener('scroll',()=>{lastScroll=performance.now();if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+// sections run their looping animations only while on screen
+const liveObs=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('live',e.isIntersecting)),{rootMargin:'150px 0px'});document.querySelectorAll('.band,.wall').forEach(el=>liveObs.observe(el));
+// size the spinning border to the featured card
+const sizeWide=()=>document.querySelectorAll('.card.wide').forEach(c=>c.style.setProperty('--d',Math.ceil(Math.hypot(c.offsetWidth,c.offsetHeight)+8)+'px'));
+const wideRO=new ResizeObserver(()=>requestAnimationFrame(sizeWide));wideRO.observe($('#cards'));
+// rebuild only after the layout settles and the visitor has stopped scrolling, so loading images never stall a scroll
+let rbT=0,rbW=innerWidth;const rebuild=()=>{clearTimeout(rbT);rbT=setTimeout(function go(){if(performance.now()-lastScroll<350){rbT=setTimeout(go,350);return}buildRoute()},250)};
+const bodyRO=new ResizeObserver(rebuild);bodyRO.observe(document.body);addEventListener('load',rebuild);
+addEventListener('resize',()=>{if(innerWidth!==rbW){rbW=innerWidth;rebuild()}else{vh=innerHeight;maxS=Math.max(1,lastH-vh)}},{passive:true});
+buildRoute(true);frame();sizeWide();
+// 3D tilt on cards (mouse only)
+function tiltBind(){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  document.querySelectorAll('.card:not([data-tilt]),.jump a:not([data-tilt]),.tr:not([data-tilt])').forEach(el=>{el.dataset.tilt=1;
+    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transition='transform .08s';el.style.transform=`perspective(900px) rotateX(${(-y*7).toFixed(2)}deg) rotateY(${(x*8).toFixed(2)}deg) translateY(-5px)`});
+    el.addEventListener('pointerleave',()=>{el.style.transition='transform .5s cubic-bezier(.2,.8,.2,1)';el.style.transform=''})})}
+tiltBind();
+
+/* ---------- contact ---------- */
+
+$('#copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText($('#em').textContent);e.target.textContent='Copied'}catch(err){e.target.textContent='Select and copy'}setTimeout(()=>e.target.textContent='Copy',2000)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
